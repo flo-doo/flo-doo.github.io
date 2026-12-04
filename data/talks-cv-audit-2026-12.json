@@ -1,0 +1,1106 @@
+{
+  "source": "FlorenceDoo_CV_UMarylandFormat.pdf",
+  "sections": "National and International, printed pages 22-28",
+  "snapshotAsOf": "2026-12-04",
+  "completedCounts": {
+    "national": 91,
+    "international": 20
+  },
+  "notes": [
+    "One numbered CV entry is one presentation; co-moderated and panel sessions retain the CV classification.",
+    "Explicitly virtual presentations count as talks but never as physical map visits.",
+    "Spain is country-only in the CV; no city or travel itinerary inferred.",
+    "Local presentations and travel-emissions records were not re-audited."
+  ],
+  "records": [
+    {
+      "scope": "national",
+      "cvItem": 1,
+      "sourceText": "Doo F, DeBenedectis C, Kagetsu N. “LGBT 101: What We Should Know Beyond Preferred Pronouns.” AUR Annual Meeting, Baltimore, MD, May 12, 2019.",
+      "delivery": "in-person",
+      "location": "Baltimore, MD",
+      "hostLocation": "Baltimore, MD",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 2,
+      "sourceText": "Doo F. “Lunch and Learn: Dynamic Digital Radiography.” RSNA Annual Meeting, Chicago, IL, Dec 2, 2019.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 3,
+      "sourceText": "Blackburn TJ, Carroll E, Doo FX, Kagetsu NJ, Pryluck DS, Weir ML, Zavaletta VA (*alphabetical). “M1-RCP03: Moving Beyond the Gender Binary: Exploring the Gender Spectrum and Diversity in Patient Care, Education, and Research.” RSNA Annual Meeting, Chicago, IL, Nov 29, 2021.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 4,
+      "sourceText": "Doo FX. “Transgender Patients & Imaging.” New York State Radiological Society (NYSRS), New York, NY (Virtual), Dec 15, 2021.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "New York, NY",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 5,
+      "sourceText": "Doo FX. Grand Rounds: “Gender Affirming Care 101 for Radiologists.” Department of Radiology, University of Wisconsin–Madison, Madison, WI (Virtual), Dec 16, 2021.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Madison, WI",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 6,
+      "sourceText": "Anzai Y, Chew C, Doo FX, Gibbs I, Hindman N, Omary R, Yee J (*alphabetical). “Why I Do It – Diversity Benefits Everyone – Let’s Grow the Pie” (Refresher Course: The Importance of Allyship, RSNA DEI Committee). RSNA Annual Meeting, Chicago, IL, Nov 29, 2022.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 7,
+      "sourceText": "Doo FX, Yi PH, Trivedi H (*alphabetical). “Failures, Biases, and More: When Good AI Goes Bad.” RSNA Annual Meeting, Chicago, IL, Nov 30, 2022.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 8,
+      "sourceText": "Blackburn T, Carroll E, Doo FX, Kagetsu N, Pryluck D, Stowell J, Weir M, Zavaletta V (*alphabetical). “Beyond the Binary: Imaging Findings, Screening Guidelines, and Radiology Practice Considerations for Transgender and Gender-Diverse Patients” (RSNA DEI Committee). RSNA Annual Meeting, Chicago, IL, Nov 30, 2022.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 9,
+      "sourceText": "Doo F. “Mapping the AI-Human Loop in Radiology: Informatics Drives the Socio(technical) Determinants of Health.” Informatics Lecture, University of Pennsylvania, Philadelphia, PA, Mar 15, 2023.",
+      "delivery": "in-person",
+      "location": "Philadelphia, PA",
+      "hostLocation": "Philadelphia, PA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 10,
+      "sourceText": "Doo F. Grand Rounds: “LGBTQ+ Inclusive Radiology.” Department of Radiology, Stanford Health Care, Palo Alto, CA, Mar 29, 2023.",
+      "delivery": "in-person",
+      "location": "Palo Alto, CA",
+      "hostLocation": "Palo Alto, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 11,
+      "sourceText": "Doo F. “GERRAF Research in Progress.” AUR Annual Meeting, Austin, TX, Apr 26, 2023.",
+      "delivery": "in-person",
+      "location": "Austin, TX",
+      "hostLocation": "Austin, TX",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 12,
+      "sourceText": "Doo F. “ChatGPT (& Generative AI): A New Frontier for Healthcare.” Artificial Intelligence in Radiology Education (AIRE), Birmingham, AL, May 12, 2023.",
+      "delivery": "in-person",
+      "location": "Birmingham, AL",
+      "hostLocation": "Birmingham, AL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 13,
+      "sourceText": "Chang K, Dekhargani S, Doo FX, Hong W, Maduram A, Murphy P, Negrete L, O’Neal D, Shah B (*alphabetical). “UCSD T32 Workshop – Early Career Panel.” University of California, San Diego, CA (Virtual), Aug 8, 2023.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "San Diego, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 14,
+      "sourceText": "Doo F. “Institutional and Environmental Costs of Large Language Models (LLMs).” Radiology Editors Forum, Chicago, IL (Virtual), Aug 12, 2023.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 15,
+      "sourceText": "Doo FX, Murray JC. “ChatGPT vs. Clinician.” Johns Hopkins inHealth Precision Medicine Symposium, Baltimore, MD, Oct 3, 2023.",
+      "delivery": "in-person",
+      "location": "Baltimore, MD",
+      "hostLocation": "Baltimore, MD",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 16,
+      "sourceText": "Doo F. “Applications of AI in Body Imaging.” Artificial Intelligence in Radiology Education (AIRE), Birmingham, AL, Oct 5, 2023.",
+      "delivery": "in-person",
+      "location": "Birmingham, AL",
+      "hostLocation": "Birmingham, AL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 17,
+      "sourceText": "Doo FX, Flores EJ, Kagetsu NK, Narayan AK, Prosper AE (*alphabetical). “Health Equity: How to Design Projects and Publish.” ACR Quality, Safety, and Informatics Conference, San Diego, CA, Oct 24, 2023.",
+      "delivery": "in-person",
+      "location": "San Diego, CA",
+      "hostLocation": "San Diego, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 18,
+      "sourceText": "Doo FX, Haver H, Kim W, Yi PH (*alphabetical, Moderator). “ChatGPT and Transformers.” ACR Quality, Safety, and Informatics Conference, San Diego, CA, Oct 26, 2023.",
+      "delivery": "in-person",
+      "location": "San Diego, CA",
+      "hostLocation": "San Diego, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 19,
+      "sourceText": "Doo FX. Diversity, Equity, and Inclusion Grand Rounds: “Pixels to People: Mapping the Equity Gaps in Radiology Artificial Intelligence.” Department of Radiology, Vanderbilt University Medical Center, Nashville, TN, Oct 26, 2023.",
+      "delivery": "in-person",
+      "location": "Nashville, TN",
+      "hostLocation": "Nashville, TN",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 20,
+      "sourceText": "Doo FX. “AI for Health Management.” Lindenhaus, Miami, FL, Nov 18, 2023.",
+      "delivery": "in-person",
+      "location": "Miami, FL",
+      "hostLocation": "Miami, FL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 21,
+      "sourceText": "Doo FX. “Generative AI for Physicians and Patients.” Lindenhaus, Miami, FL, Nov 18, 2023.",
+      "delivery": "in-person",
+      "location": "Miami, FL",
+      "hostLocation": "Miami, FL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 22,
+      "sourceText": "Callen A, Carroll E, Doo FX, Freeman N, Pryluck DS, Tomblinson C, Zavaletta VA (*alphabetical). “Beyond Binary: Supporting Gender Diversity in Radiology.” RSNA Annual Meeting, Chicago, IL, Nov 29, 2023.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 23,
+      "sourceText": "Doo FX. “Clinical Evaluation of Artificial Intelligence” (Module 2, RSNA AI in Emergency Radiology Course). RSNA, Chicago, IL, Jan 19, 2024.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 24,
+      "sourceText": "Doo FX. “AI Applications for Transformative Health.” Lindenhaus, Washington, DC, Jan 20, 2024.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 25,
+      "sourceText": "Doo FX. “Research Update.” AAR Clinical Effectiveness Radiology Research Fellowship (CERRAF) Winter Retreat, San Diego, CA, Feb 7, 2024.",
+      "delivery": "in-person",
+      "location": "San Diego, CA",
+      "hostLocation": "San Diego, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 26,
+      "sourceText": "Doo FX. “A Brief Dive Into Generative AI: Applying Tools like ChatGPT to Innovative Research.” Women in Bio – Capital Region Chapter, Baltimore, MD, Feb 28, 2024.",
+      "delivery": "in-person",
+      "location": "Baltimore, MD",
+      "hostLocation": "Baltimore, MD",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 27,
+      "sourceText": "Doo FX, Hashimoto D, Triola MM, Rehman S (*alphabetical). Opening Plenary: “AI Literacy: The Competency You Didn’t Know You Need.” AAMC GRA/ORR/CFAS Professional Development Conference, Arlington, VA, Apr 2, 2024.",
+      "delivery": "in-person",
+      "location": "Arlington, VA",
+      "hostLocation": "Arlington, VA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 28,
+      "sourceText": "Doo FX, Reeder S (*alphabetical, Co-Moderators). “Negotiating for Time and Resources to Pursue Research.” AUR Annual Meeting, Boston, MA, Apr 3, 2024.",
+      "delivery": "in-person",
+      "location": "Boston, MA",
+      "hostLocation": "Boston, MA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 29,
+      "sourceText": "Andriole KP, Doo FX (*alphabetical, Co-Moderators). “Scientific Session 2: Artificial Intelligence.” AUR Annual Meeting, Boston, MA, Apr 4, 2024.",
+      "delivery": "in-person",
+      "location": "Boston, MA",
+      "hostLocation": "Boston, MA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 30,
+      "sourceText": "Doo FX. “Integrating AI in the Radiology Workflow: Brief Practical Points” (Session: Practical AI Solutions in Clinical Practice, CME). ACR Annual Meeting, Washington, DC, Apr 15, 2024.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 31,
+      "sourceText": "Doo FX. “Generative AI and NLP Applications in the Radiology Workflow” (Module 5, RSNA AI in Emergency Radiology Course). RSNA, Chicago, IL, Apr 22, 2024.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 32,
+      "sourceText": "Doo FX. “AI 101.” Delivery Science Fellowship Program, Kaiser Permanente Division of Research, Pleasanton, CA (Virtual), May 15, 2024.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Pleasanton, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 33,
+      "sourceText": "Doo FX. “Practical AI in the Radiology Workflow.” Virginia Radiological Society Annual Meeting, Richmond, VA, Aug 3, 2024.",
+      "delivery": "in-person",
+      "location": "Richmond, VA",
+      "hostLocation": "Richmond, VA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 34,
+      "sourceText": "Doo FX. “Decoding Disparities: An Interactive Session on DEI for Radiology Artificial Intelligence.” Eli Lilly (Virtual), Aug 14, 2024.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 35,
+      "sourceText": "Doo FX. “Pixels to Practice: Imaging’s Role in Medical AI.” Artificial Intelligence in Academic Medicine Webinar Series, AAMC (Virtual), Aug 27, 2024.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 36,
+      "sourceText": "Doo FX. Grand Rounds: “Clinical AI 101: Applications & Future Directions in Emergency Care.” Department of Emergency Medicine, OUWB, Royal Oak, MI, Sep 12, 2024.",
+      "delivery": "in-person",
+      "location": "Royal Oak, MI",
+      "hostLocation": "Royal Oak, MI",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 37,
+      "sourceText": "Doo FX. “Revolutionizing Precision Medicine with Generative AI from Medical Education to Patient Care.” Center for Excellence in Medical Education (CEME), OUWB, Royal Oak, MI, Sep 12, 2024.",
+      "delivery": "in-person",
+      "location": "Royal Oak, MI",
+      "hostLocation": "Royal Oak, MI",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 38,
+      "sourceText": "Doo FX. “Climate-Conscious Precision Medicine: AI, Climate Change, and Imaging Care Delivery for Cancer.” Cancer Control and Population Sciences Center, University of Michigan Rogel Cancer Center, Ann Arbor, MI, Sep 13, 2024.",
+      "delivery": "in-person",
+      "location": "Ann Arbor, MI",
+      "hostLocation": "Ann Arbor, MI",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 39,
+      "sourceText": "Doo FX (Co-Moderator with Burk K, Flores EJ). “Artificial Intelligence in an HRO” (Session: The Role of AI in Equity-Informed High Reliability Organizations). ACR Annual Quality & Safety Meeting, Washington, DC, Sep 20, 2024.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 40,
+      "sourceText": "Doo FX. “Radiology Artificial Intelligence for a Sustainable Future” (TED-like Talks Session). SABI Annual Meeting, Washington, DC, Oct 5, 2024.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 41,
+      "sourceText": "Doo FX. “Intelligent Imaging: Exploring the Sustainability of Radiology and Radiology AI.” SABI Annual Meeting, Washington, DC, Oct 6, 2024.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 42,
+      "sourceText": "Doo FX. “Practical Radiology AI for Residents.” Department of Radiology, University of Kentucky, Lexington, KY (Virtual), Oct 15, 2024.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Lexington, KY",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 43,
+      "sourceText": "Doo FX. Grand Rounds: “Interactive Session: Let’s Decode Disparities in Radiology Artificial Intelligence.” Department of Radiology, University of Kentucky, Lexington, KY (Virtual), Oct 15, 2024.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Lexington, KY",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 44,
+      "sourceText": "Doo FX, Oswald F, Love E (*alphabetical; facilitator: Dunleavy D). “Charting the Ethical Course: AI in UME Admissions & GME Selection Processes.” AAMC Learn Serve Lead, Atlanta, GA, Nov 9, 2024.",
+      "delivery": "in-person",
+      "location": "Atlanta, GA",
+      "hostLocation": "Atlanta, GA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 45,
+      "sourceText": "Albasha H, Doo FX, Haver HL (*alphabetical). “Engaging in Research During Radiology Training.” Discovery Theater, RSNA Annual Meeting, Chicago, IL, Dec 2, 2024.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 46,
+      "sourceText": "Doo FX (with Dako F, Succi M; moderator: Flores EJ). “Potential Pitfalls and Opportunities for Health Equity in AI” (Session: Advancing Justice-Oriented Innovation in Radiology). RSNA Annual Meeting, Chicago, IL, Dec 5, 2024.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 47,
+      "sourceText": "Doo FX. “Sustainability, Imaging Informatics, and Artificial Intelligence.” Mass General Brigham Radiology Sustainability Series, Boston, MA (Virtual), Jan 15, 2025",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Boston, MA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 48,
+      "sourceText": "Doo FX. “Journal Club: Environmental Sustainability and AI in Radiology: A Double-Edged Sword.” MICCAI 2025 BraTS Lighthouse Challenge Journal Club (Virtual), Jan 28, 2025.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 49,
+      "sourceText": "Doo FX. “Research Update.” AAR CERRAF Winter Retreat, San Diego, CA, Feb 3–5, 2025.",
+      "delivery": "in-person",
+      "location": "San Diego, CA",
+      "hostLocation": "San Diego, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 50,
+      "sourceText": "Doo FX, Souza D. “AI in Radiology Training: What Program Directors Need to Know, From Recruitment to Practice.” APDR / AAR 73rd Annual Meeting, Los Angeles, CA, Mar 11, 2025.",
+      "delivery": "in-person",
+      "location": "Los Angeles, CA",
+      "hostLocation": "Los Angeles, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 51,
+      "sourceText": "Doo FX. “Cost of Cloud: Strategic Considerations for Medical Imaging & Radiology AI.” AAR 73rd Annual Meeting, Los Angeles, CA, Mar 12, 2025.",
+      "delivery": "in-person",
+      "location": "Los Angeles, CA",
+      "hostLocation": "Los Angeles, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 52,
+      "sourceText": "Doo FX, Flores EJ. “AI in Health Disparities/Health Services Research.” AAR 73rd Annual Meeting, Los Angeles, CA, Mar 14, 2025.",
+      "delivery": "in-person",
+      "location": "Los Angeles, CA",
+      "hostLocation": "Los Angeles, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 53,
+      "sourceText": "Doo FX. “Trends in Practical Artificial Intelligence (AI) for Radiologists.” American Osteopathic College of Radiology (AOCR) CME Webinar Series (Virtual), Mar 19, 2025.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 54,
+      "sourceText": "Doo FX, McGinty G, Podlaski A (*alphabetical, Panelist). “Leadership, Advocacy, and Policy: The Radiologist’s Role Beyond the Reading Room.” ACR Annual Meeting, Washington, DC, May 3, 2025.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 55,
+      "sourceText": "Doo FX (Moderator/Speaker, with Tejani A, Hosseiny M). “Sustainability (and AI)” (Session: Human-AI Partnership and Sustainable Implementation). ACR Data Science Summit, Washington, DC, May 20, 2025.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 56,
+      "sourceText": "Doo FX (Moderator/Speaker, with Adewole M, Chuapetcharasopon C, King A, Huisman M). “Sustainability in Medical Imaging and Informatics: Global Perspectives and Innovation” (Session 2014). SIIM Annual Conference, Portland, OR, May 21, 2025.",
+      "delivery": "in-person",
+      "location": "Portland, OR",
+      "hostLocation": "Portland, OR",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 57,
+      "sourceText": "Doo FX. “Do You See What AI See? Perspectives on Safe AI from a Radiologist.” U.S. Food and Drug Administration (FDA), Silver Spring, MD, Jul 16, 2025.",
+      "delivery": "in-person",
+      "location": "Silver Spring, MD",
+      "hostLocation": "Silver Spring, MD",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 58,
+      "sourceText": "Claytor M, Doo FX, Ho-Supanich M, MacDougall R (*alphabetical). “Bayer Panel on AI: How Physicists Can Evolve the AI Strategy for Their Enterprise.” American Association of Physicists in Medicine (AAPM) Annual Meeting, Washington, DC, Jul 29, 2025.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 59,
+      "sourceText": "Doo FX. Visiting Professor Grand Rounds (Morning Session): “Radiology Jeopardy: GI/GU Imaging, Artifacts, and Diagnostic Pitfalls.” Department of Radiology, Michigan State University, East Lansing, MI, Aug 19, 2025.",
+      "delivery": "in-person",
+      "location": "East Lansing, MI",
+      "hostLocation": "East Lansing, MI",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 60,
+      "sourceText": "Doo FX. Visiting Professor Grand Rounds (Afternoon Session): “AI & AI: Artificial Intelligence, Academic Impact, and Career Thoughts.” Department of Radiology, Michigan State University, East Lansing, MI, Aug 19, 2025.",
+      "delivery": "in-person",
+      "location": "East Lansing, MI",
+      "hostLocation": "East Lansing, MI",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 61,
+      "sourceText": "Doo FX. Keynote Speaker: “Between Worlds: Radiologists Leading Human-AI Ecosystems.” ACR Quality, Safety, and Informatics Annual Conference, San Diego, CA, Sep 11, 2025.",
+      "delivery": "in-person",
+      "location": "San Diego, CA",
+      "hostLocation": "San Diego, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 62,
+      "sourceText": "Doo FX (Co-Moderator). “The Future of AI and Radiology.” AI Literacy Course (AIRE–SABI Partnership), Nashville, TN, Oct 11, 2025.",
+      "delivery": "in-person",
+      "location": "Nashville, TN",
+      "hostLocation": "Nashville, TN",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 63,
+      "sourceText": "Do R, Doo FX, Reeder S, Smith A (*alphabetical, Panelist; moderators: Gold G, Tong A). “Plenary Discussion, Part 2: High Value AI.” SABI Annual Meeting, Nashville, TN, Oct 14, 2025.",
+      "delivery": "in-person",
+      "location": "Nashville, TN",
+      "hostLocation": "Nashville, TN",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 64,
+      "sourceText": "Doo FX (with Trivedi P, Lee CI). “The (Not So) Ugly: Beyond the Hype – Practical Tips for Assessing Radiologic Innovation” (Session: Go vs. No-Go: Evaluating New Technologies for Clinical Adoption). RSNA Annual Meeting, Chicago, IL, Nov 30, 2025.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 65,
+      "sourceText": "Doo FX, Gichoya J, Langlotz C, Wang M (*alphabetical; moderators: Kottler N, McGinty G). “The Human Side of AI: Improving Care Delivery and the Care Team’s Quality of Life” (Intelerad Lunch & Learn). RSNA Annual Meeting, Chicago, IL, Dec 1, 2025.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 66,
+      "sourceText": "Doo FX, Hanneman K (*alphabetical, Co-Moderators). “Sustainability: Science Session.” RSNA Annual Meeting, Chicago, IL, Dec 1, 2025.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 67,
+      "sourceText": "Boak TL, Brown M, Doo FX, Northrup B (*alphabetical; moderators: Zalis M, Hernandez A). “Ask Me Anything: Imaging Sustainability.” Discovery Theater, RSNA Annual Meeting, Chicago, IL, Dec 2, 2025.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 68,
+      "sourceText": "Chan S, Doo FX, Simpson S (*alphabetical). “Integrating Research into Your Career” (Introduction to Academic Radiology Course for Junior Faculty [ITARJF]). RSNA Annual Meeting, Chicago, IL, Dec 2, 2025.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 69,
+      "sourceText": "Doo FX. “Climate Change and the Need for Sustainability in Radiology” (Bayer Invited Talk). RSNA Annual Meeting, Chicago, IL, Dec 3, 2025.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 70,
+      "sourceText": "Doo FX (with Giannikopoulos D, Klontzas M, Prevedello LMS). “U.S. Federal and State Regulation of AI” (Session: Best Practices for AI Model Regulation). RSNA Annual Meeting, Chicago, IL, Dec 4, 2025.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 71,
+      "sourceText": "Doo FX. “Research Update.” AAR CERRAF Winter Retreat, San Diego, CA, Feb 2–3, 2026.",
+      "delivery": "in-person",
+      "location": "San Diego, CA",
+      "hostLocation": "San Diego, CA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 72,
+      "sourceText": "Doo FX. Grand Rounds: “Real-World AI: Practical Tools Across the Radiology Workflow.” Department of Radiology, Columbia University Vagelos College of Physicians and Surgeons, New York, NY, Feb 6, 2026.",
+      "delivery": "in-person",
+      "location": "New York, NY",
+      "hostLocation": "New York, NY",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 73,
+      "sourceText": "Doo FX. “AI Is Not the Human Eye – and What That Means for Radiology Patient Care” (Symposium: When Clinical Judgment and AI Diverge: Clinical, Legal, and Ethical Considerations). Frontiers in Data Science and AI Initiative, Data Science Institute, Columbia University, New York, NY, Feb 9, 2026.",
+      "delivery": "in-person",
+      "location": "New York, NY",
+      "hostLocation": "New York, NY",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 74,
+      "sourceText": "Doo FX, Huang H, Kulkarni P, Shah N, Suryavanshi A (*alphabetical). “Introduction to UM-IHC and AMPLIFAI – A Liver Imaging Dataset.” U.S. Food and Drug Administration (FDA), Silver Spring, MD, Feb 11, 2026.",
+      "delivery": "in-person",
+      "location": "Silver Spring, MD",
+      "hostLocation": "Silver Spring, MD",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 75,
+      "sourceText": "Doo FX. “AI Tools in the Real-World Radiology Workflow.” AI/Machine Learning Series, Radiology Residency Program, Brigham and Women’s Hospital, Boston, MA (Virtual), Feb 12, 2026.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Boston, MA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 76,
+      "sourceText": "Dickerson G, Doo FX (*alphabetical). “Sustainable Artificial Intelligence: Co-Creating a Greener Future for Radiology” (RAHSR Session: Greener Imaging). AAR 74th Annual Meeting, Pittsburgh, PA, Mar 18, 2026.",
+      "delivery": "in-person",
+      "location": "Pittsburgh, PA",
+      "hostLocation": "Pittsburgh, PA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 77,
+      "sourceText": "Doo FX, Gichoya J. Brogdon Panel: “Artificial Intelligence & the Future of Radiology Education.” AAR 74th Annual Meeting, Pittsburgh, PA, Mar 19, 2026.",
+      "delivery": "in-person",
+      "location": "Pittsburgh, PA",
+      "hostLocation": "Pittsburgh, PA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 78,
+      "sourceText": "Doo FX (Moderator). “Scientific Session: Artificial Intelligence.” AAR 74th Annual Meeting, Pittsburgh, PA, Mar 19, 2026.",
+      "delivery": "in-person",
+      "location": "Pittsburgh, PA",
+      "hostLocation": "Pittsburgh, PA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 79,
+      "sourceText": "Doo FX. “Radiologist-AI Collaboration/Teaming.” ARRS 2026 Categorical Course on Clinical AI in Radiology, Pittsburgh, PA, Apr 13, 2026.",
+      "delivery": "in-person",
+      "location": "Pittsburgh, PA",
+      "hostLocation": "Pittsburgh, PA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 80,
+      "sourceText": "Doo FX. “Should You Believe What You See? Medical Imaging and the Reality of Digital Twins” (Digital Twins for Healthcare Workshop). Frontiers in Data Science and AI Initiative, Data Science Institute, Columbia University, New York, NY, Apr 27, 2026.",
+      "delivery": "in-person",
+      "location": "New York, NY",
+      "hostLocation": "New York, NY",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 81,
+      "sourceText": "Blaya J, Doo FX, Koo B, Kotecha N (*alphabetical; moderator: Andrew D). Panel: “From Pitch to Pilot: What Healthcare Stakeholders Look For in Startups.” InterSystems READY 2026, National Harbor, MD, Apr 27, 2026.",
+      "delivery": "in-person",
+      "location": "National Harbor, MD",
+      "hostLocation": "National Harbor, MD",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 82,
+      "sourceText": "Doo FX, Mullen L, Min R, Smith E (*alphabetical; moderator: Bolanos J). Panel: “Finding Your Niche in Radiology: A Day in the Life and Career Pathways for Radiologists.” Medical Student Section (MSS), ACR Annual Meeting, Washington, DC, May 2, 2026.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 83,
+      "sourceText": "Doo FX. “The AI-Era Radiologist: Practical Cases for the Upcoming Decade.” Resident & Fellows Section (RFS), ACR Annual Meeting, Washington, DC, May 2, 2026.",
+      "delivery": "in-person",
+      "location": "Washington, DC",
+      "hostLocation": "Washington, DC",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 84,
+      "sourceText": "Doo FX. Grand Rounds: “Infrastructure to Impact: Radiology Is the Health System Model for Trustworthy AI.” Department of Radiology, University of Alabama at Birmingham (UAB), Birmingham, AL, Jun 1, 2026.",
+      "delivery": "in-person",
+      "location": "Birmingham, AL",
+      "hostLocation": "Birmingham, AL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 85,
+      "sourceText": "Celedon JC, deFilippi C, Doo FX, Fiedler G (*alphabetical). “Clinical Panel.” IEEE/ACM Conference on Connected Health: Applications, Systems, and Engineering Technologies (CHASE), Pittsburgh, PA, Aug 4, 2026.",
+      "delivery": "in-person",
+      "location": "Pittsburgh, PA",
+      "hostLocation": "Pittsburgh, PA",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 86,
+      "sourceText": "Doo FX, Gerson R, Northrup B, Omary R (*alphabetical, Panelist; moderator: Patel A). “Sustainability Journal Club.” ACR (Virtual), Aug 6, 2026.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 87,
+      "sourceText": "Doo FX. Visiting Professor Grand Rounds: “Upskill or Deskill? Practical Cases for the AI-Era Radiologist.” Department of Radiology, University of Vermont, Burlington, VT, Nov 6, 2026.",
+      "delivery": "in-person",
+      "location": "Burlington, VT",
+      "hostLocation": "Burlington, VT",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 88,
+      "sourceText": "Doo FX. Visiting Professor Lecture: “GI/GU Radiology Jeopardy.” Department of Radiology, University of Vermont, Burlington, VT, Nov 6, 2026.",
+      "delivery": "in-person",
+      "location": "Burlington, VT",
+      "hostLocation": "Burlington, VT",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 89,
+      "sourceText": "Doo FX. Visiting Professor Grand Rounds: “Real-World AI: Practical Tools Across the Radiology Workflow.” Department of Radiology, University of Vermont, Burlington, VT, Nov 6, 2026.",
+      "delivery": "in-person",
+      "location": "Burlington, VT",
+      "hostLocation": "Burlington, VT",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 90,
+      "sourceText": "Chan S, Doo FX, Simpson S (*alphabetical). “Integrating Research into Your Career” (ITARJF). RSNA Annual Meeting, Chicago, IL, Dec 1, 2026.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 91,
+      "sourceText": "Doo FX (with Summers R, Wald C, Patel T; moderators: Kundu S, Raichandani S). “Contested Ground: Debating the Future of Artificial Intelligence in Radiology” (Sponsored by Government Relations Committee). RSNA Annual Meeting, Chicago, IL, Dec 3, 2026.",
+      "delivery": "in-person",
+      "location": "Chicago, IL",
+      "hostLocation": "Chicago, IL",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "national",
+      "cvItem": 92,
+      "sourceText": "Doo FX, Kim W, Shih G (*alphabetical, Panelist; moderator: Kottler N). “What’s Happening in the ‘Real World’ Around AI.” Intelerad–RadEqual Webinar (Virtual), Dec 15, 2026.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "national",
+      "cvItem": 93,
+      "sourceText": "Doo FX. Invited Informatics Lecture, Radiology Residency Informatics Track, Department of Radiology, Emory University, Atlanta, GA (Virtual), Jan 13, 2027",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Atlanta, GA",
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "national",
+      "cvItem": 94,
+      "sourceText": "Doo FX. Grand Rounds, Department of Radiology, Johns Hopkins University School of Medicine, Baltimore, MD, Feb 11, 2027.",
+      "delivery": "in-person",
+      "location": "Baltimore, MD",
+      "hostLocation": "Baltimore, MD",
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "national",
+      "cvItem": 95,
+      "sourceText": "Doo FX, Lane BF, Tonascia M (*alphabetical). “You vs. the Machine: A Case-Based Introduction to Trustworthy Abdominal Imaging AI.” Society of Abdominal Radiology (SAR) Annual Meeting, Carlsbad, CA, Mar 1, 2027.",
+      "delivery": "in-person",
+      "location": "Carlsbad, CA",
+      "hostLocation": "Carlsbad, CA",
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "national",
+      "cvItem": 96,
+      "sourceText": "Doo FX. “When AI Fails, Who Is Accountable?” AAR Annual Meeting, Salt Lake City, UT, Apr 14, 2027.",
+      "delivery": "in-person",
+      "location": "Salt Lake City, UT",
+      "hostLocation": "Salt Lake City, UT",
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "national",
+      "cvItem": 97,
+      "sourceText": "Doo FX (with Peacock J, Richards T, Tippareddy C, Zhang ZJ; moderators: Faraji N, Zhang ZJ). “AI for Coding and Data Analysis: From Dataset to Insight” (Session: AI-Enabled Radiology Research, RRA). AAR Annual Meeting, Salt Lake City, UT, Apr 14, 2027.",
+      "delivery": "in-person",
+      "location": "Salt Lake City, UT",
+      "hostLocation": "Salt Lake City, UT",
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "national",
+      "cvItem": 98,
+      "sourceText": "Doo FX. Robert Novelline Lecture: “Did the Patient Get Better?” AAR Annual Meeting, Salt Lake City, UT, Apr 16, 2027.",
+      "delivery": "in-person",
+      "location": "Salt Lake City, UT",
+      "hostLocation": "Salt Lake City, UT",
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "national",
+      "cvItem": 99,
+      "sourceText": "Doo FX. Grand Rounds, Department of Radiology, Warren Alpert Medical School of Brown University, Providence, RI, May 12, 2027.",
+      "delivery": "in-person",
+      "location": "Providence, RI",
+      "hostLocation": "Providence, RI",
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "international",
+      "cvItem": 1,
+      "sourceText": "Doo FX. “Fistula in Ano: Radiology Discussion.” Mount Sinai Department of Radiology–Surgery Partnership with Kyabirwa Surgical Center, Kyabirwa, Uganda (Virtual), Nov 12, 2021.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Kyabirwa, Uganda",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 2,
+      "sourceText": "Doo FX, Yi PH. “Digital Workflows.” Sustainable Dialogue for Peaceful Uses, Civilian Research and Development Foundation (CRDF) Global & Ghanaian Ministry of Health, Accra, Ghana, Jul 20, 2023.",
+      "delivery": "in-person",
+      "location": "Accra, Ghana",
+      "hostLocation": "Accra, Ghana",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 3,
+      "sourceText": "Doo FX. “Decoding Disparities: An Interactive Session on DEI for Radiology Artificial Intelligence.” Society of Nuclear Medicine and Molecular Imaging (SNMMI) Annual DEI CME Session, Toronto, Canada, Jun 10, 2024.",
+      "delivery": "in-person",
+      "location": "Toronto, Canada",
+      "hostLocation": "Toronto, Canada",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 4,
+      "sourceText": "Doo FX. “Sustainable Diagnosis: Environmental Impact of Imaging AI.” THIS Space Annual Conference, The Healthcare Improvement Studies (THIS) Institute, University of Cambridge, Cambridge, United Kingdom (Virtual), Nov 26, 2024.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "Cambridge, United Kingdom",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 5,
+      "sourceText": "Doo FX. “AI, Green Radiology, & Planetary Health” (Session: Green Radiology: More than Meets the Eye). Asian Oceanian Society of Radiology (Virtual), Jan 17, 2025.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 6,
+      "sourceText": "Doo FX. Keynote Session Speaker: “Energy, Water, and Hidden Costs: Sustainability Impacts of (Generative) AI in Radiology” (Session: Generative AI in Clinical Radiology: Current Status, Challenges, and Future Directions). European Congress of Radiology (ECR), Vienna, Austria, Feb 26, 2025.",
+      "delivery": "in-person",
+      "location": "Vienna, Austria",
+      "hostLocation": "Vienna, Austria",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 7,
+      "sourceText": "Doo FX (Moderator). “AI-Driven Evolution: Enhancing Image Quality, Workflow, & Professional Identity for Radiographers” (RPS 414). ECR, Vienna, Austria, Feb 26, 2025.",
+      "delivery": "in-person",
+      "location": "Vienna, Austria",
+      "hostLocation": "Vienna, Austria",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 8,
+      "sourceText": "Doo FX. “More than Machines: Clinical Perspectives on AI Bias and Health Equity.” International Society for Magnetic Resonance in Medicine (ISMRM) Equity, Diversity, and Inclusion Task Force Webinar (Virtual), Mar 27, 2025.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 9,
+      "sourceText": "Doo FX. “Environmental Considerations for Medical Artificial Intelligence and Informatics.” IS3R Value-Based Radiology Sustainability Task Force Meeting (Virtual), Jun 10, 2025.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 10,
+      "sourceText": "Doo FX. “Environmental Impact of Data Storage and AI in Cardiac CT.” Society of Cardiovascular Computed Tomography (SCCT) 20th Annual Scientific Meeting, Montreal, Canada, Jul 18, 2025.",
+      "delivery": "in-person",
+      "location": "Montreal, Canada",
+      "hostLocation": "Montreal, Canada",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 11,
+      "sourceText": "Doo FX. Spotlight Oral Presentation: “Trustworthy Clinical Thinking in MLLMs: Hierarchical Energy-Based Reasoning for Interpretable Medical Scans (HERMES).” 1st Workshop on Multimodal Large Language Models in Clinical Practice, MICCAI, Daejeon, South Korea, Sep 23, 2025.",
+      "delivery": "in-person",
+      "location": "Daejeon, South Korea",
+      "hostLocation": "Daejeon, South Korea",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 12,
+      "sourceText": "Doo FX. “Sustainable and Responsible Use of LLMs in Radiology AI Ecosystems.” European Society of Radiology (ESR) Master Class in AI (Virtual), Feb 18, 2026.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 13,
+      "sourceText": "Doo FX (Chairperson/Moderator). “IT Professionals Session (IT 9): Data Hosting Strategies for Enterprise Imaging and AI?” ECR 2026, Vienna, Austria, Mar 5, 2026.",
+      "delivery": "in-person",
+      "location": "Vienna, Austria",
+      "hostLocation": "Vienna, Austria",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 14,
+      "sourceText": "Doo FX. “LLMs and Gen AI: Big Impact with Big Gains?” (Session: ESR Sustainability 21 – AI, Data Storage, and Sustainability). ECR 2026, Vienna, Austria, Mar 7, 2026.",
+      "delivery": "in-person",
+      "location": "Vienna, Austria",
+      "hostLocation": "Vienna, Austria",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 15,
+      "sourceText": "Doo FX. “Real-World AI in Radiology: What Works, What Hurts, and What’s Next.” Affidea Group European Symposium on AI in Healthcare, European Union (Virtual), May 27, 2026.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": "European Union",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 16,
+      "sourceText": "Doo FX. “Sustainable Intelligence – Is Your AI Worth Its Watts?” Royal Australian and New Zealand College of Radiologists (RANZCR) AI Conference – Intelligence26, Sydney, Australia, Jul 24, 2026.",
+      "delivery": "in-person",
+      "location": "Sydney, Australia",
+      "hostLocation": "Sydney, Australia",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 17,
+      "sourceText": "Doo FX. Keynote Speaker: “Surviving the Real World: Can AI Fairness, Ethics, and Safety Make It to the Bedside?” FAIMI–BRIDGE–EPIMI Workshop, MICCAI 2026, Strasbourg, France, Sep 27, 2026.",
+      "delivery": "in-person",
+      "location": "Strasbourg, France",
+      "hostLocation": "Strasbourg, France",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 18,
+      "sourceText": "Doo FX. Opening Keynote: “AMPLIFAI: Annotated Multi-Phase Liver Imaging For Artificial Intelligence.” MICCAI 2026 Challenge Satellite Event, Strasbourg, France, Oct 1, 2026.",
+      "delivery": "in-person",
+      "location": "Strasbourg, France",
+      "hostLocation": "Strasbourg, France",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 19,
+      "sourceText": "Doo FX. Keynote Speaker: “Sustainable Intelligence: Can Radiology AI Be Green, Global, and Generational?” European Society of Medical Imaging Informatics (EuSoMII) Annual Meeting, Crete, Greece, Oct 9, 2026.",
+      "delivery": "in-person",
+      "location": "Crete, Greece",
+      "hostLocation": "Crete, Greece",
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 20,
+      "sourceText": "Barone R, Dean G, Doo FX, Morozov S, Rizk B (*alphabetical, Panelist; moderator: Huisman M). “Right Result, Right Moment: How Monitoring Turns Radiology AI into Everyday Value.” EuSoMII Webinar (Virtual), Nov 12, 2026.",
+      "delivery": "virtual",
+      "location": "Virtual",
+      "hostLocation": null,
+      "includedInCompletedSnapshot": true
+    },
+    {
+      "scope": "international",
+      "cvItem": 21,
+      "sourceText": "Doo FX. “AI in Hepatobiliary and Pancreatic Imaging: What Is Ready for Clinical Practice?” Advanced Abdominal Imaging Course, HT Medica, Spain, Jan 29, 2027",
+      "delivery": "in-person",
+      "location": "Spain",
+      "hostLocation": "Spain",
+      "includedInCompletedSnapshot": false
+    },
+    {
+      "scope": "international",
+      "cvItem": 22,
+      "sourceText": "Doo FX. “Trustworthy AI in Abdominal Imaging: From Generative and Multimodal Models to Clinical Implementation.” Advanced Abdominal Imaging Course, HT Medica, Spain, Jan 29, 2027.",
+      "delivery": "in-person",
+      "location": "Spain",
+      "hostLocation": "Spain",
+      "includedInCompletedSnapshot": false
+    }
+  ]
+}
