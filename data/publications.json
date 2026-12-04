@@ -1,7 +1,51 @@
 {
-  "updated": "2026-11-13",
-  "count": 71,
+  "updated": "2026-12-04",
+  "count": 72,
   "publications": [
+    {
+      "id": "m48",
+      "title": "Human Judgment and the Limits of Artificial Intelligence for Automated Rank Order Lists in Diagnostic Radiology Residency Selection",
+      "citation": "Savage C, Hossain R, Tonascia J, Pavlou A, Resnik CS, Doo FX*, Smith EB* (co-senior). Human Judgment and the Limits of Artificial Intelligence for Automated Rank Order Lists in Diagnostic Radiology Residency Selection. Journal of the American College of Radiology. Published online December 1, 2026.",
+      "year": 2026,
+      "doi": "10.1016/j.jacr.2026.09.006",
+      "pmid": "42727622",
+      "url": "https://doi.org/10.1016/j.jacr.2026.09.006",
+      "source": "Curated bibliography (verified Sep 2026)",
+      "tags": [
+        "trustworthy-human-ai"
+      ],
+      "date": "2026-12-01",
+      "status": "published",
+      "work_type": "journal-article"
+    },
+    {
+      "title": "Expeditionary Radiology: Designing Human-AI Collaboration in Limited-Connectivity Military Medicine",
+      "year": 2026,
+      "date": "2026-12-01",
+      "doi": "10.1016/j.jacr.2026.09.027",
+      "pmid": "42815603",
+      "url": "https://doi.org/10.1016/j.jacr.2026.09.027",
+      "citation": "Bumbarger NA, Telfer BA, Gjesteby LA, Doo FX. Expeditionary Radiology: Designing Human-AI Collaboration in Limited-Connectivity Military Medicine. Journal of the American College of Radiology. 2026 Sep. doi: 10.1016/j.jacr.2026.09.027.",
+      "work_type": "journal-article",
+      "source": "Curated bibliography (human-reviewed)",
+      "tags": [
+        "trustworthy-human-ai"
+      ],
+      "status": "published"
+    },
+    {
+      "title": "Informed Consent for Biomedical Digital Twin Research: A Risk-Stratified Lifecycle Framework (Preprint)",
+      "year": 2026,
+      "date": "2026-11-16",
+      "doi": "10.2196/preprints.117088",
+      "pmid": null,
+      "url": "https://doi.org/10.2196/preprints.117088",
+      "citation": "Klitzman R, Binkley C, Appelbaum PS, Lopez O, Doo F, Stahlberg E, Berlinger N, Chung C, Hudson FD. Informed Consent for Biomedical Digital Twin Research: A Risk-Stratified Lifecycle Framework (Preprint). 2026 Nov 16. doi: 10.2196/preprints.117088.",
+      "work_type": "posted-content",
+      "source": "ORCID + Crossref DOI",
+      "tags": [],
+      "status": "published"
+    },
     {
       "title": "Realizing the value of the divergence event in clinical human-AI interaction",
       "year": 2026,
@@ -32,37 +76,6 @@
       "date": "2026-09-24",
       "status": "published",
       "work_type": "journal-article"
-    },
-    {
-      "id": "m48",
-      "title": "Human Judgment and the Limits of Artificial Intelligence for Automated Rank Order Lists in Diagnostic Radiology Residency Selection",
-      "citation": "Savage C, Hossain R, Tonascia J, Pavlou A, Resnik CS, Doo FX*, Smith EB* (co-senior). Human Judgment and the Limits of Artificial Intelligence for Automated Rank Order Lists in Diagnostic Radiology Residency Selection. Journal of the American College of Radiology. Published online September 1, 2026.",
-      "year": 2026,
-      "doi": "10.1016/j.jacr.2026.09.006",
-      "pmid": "42727622",
-      "url": "https://doi.org/10.1016/j.jacr.2026.09.006",
-      "source": "Curated bibliography (verified Sep 2026)",
-      "tags": [
-        "trustworthy-human-ai"
-      ],
-      "date": "2026-09-01",
-      "status": "published",
-      "work_type": "journal-article"
-    },
-    {
-      "title": "Expeditionary Radiology: Designing Human-AI Collaboration in Limited-Connectivity Military Medicine",
-      "year": 2026,
-      "date": "2026-09-01",
-      "doi": "10.1016/j.jacr.2026.09.027",
-      "pmid": "42815603",
-      "url": "https://doi.org/10.1016/j.jacr.2026.09.027",
-      "citation": "Bumbarger NA, Telfer BA, Gjesteby LA, Doo FX. Expeditionary Radiology: Designing Human-AI Collaboration in Limited-Connectivity Military Medicine. Journal of the American College of Radiology. 2026 Sep. doi: 10.1016/j.jacr.2026.09.027.",
-      "work_type": "journal-article",
-      "source": "Curated bibliography (human-reviewed)",
-      "tags": [
-        "trustworthy-human-ai"
-      ],
-      "status": "published"
     },
     {
       "id": "m46",
