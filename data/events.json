@@ -94,13 +94,43 @@
       "date": "2026-11-06",
       "displayDate": "Nov 6, 2026",
       "event": "University of Vermont",
-      "title": "Grand Rounds",
+      "title": "Upskill or Deskill? Practical Cases for the AI-Era Radiologist.",
       "note": "Department of Radiology",
       "scope": "national",
       "location": "Burlington, VT",
       "lat": 44.4759,
       "lng": -73.2121,
-      "conference": "University of Vermont"
+      "conference": "University of Vermont",
+      "type": "Visiting Professor Grand Rounds",
+      "cvReference": "National 87"
+    },
+    {
+      "date": "2026-11-06",
+      "displayDate": "Nov 6, 2026",
+      "event": "University of Vermont",
+      "title": "GI/GU Radiology Jeopardy.",
+      "note": "Department of Radiology",
+      "scope": "national",
+      "location": "Burlington, VT",
+      "lat": 44.4759,
+      "lng": -73.2121,
+      "conference": "University of Vermont",
+      "type": "Visiting Professor Lecture",
+      "cvReference": "National 88"
+    },
+    {
+      "date": "2026-11-06",
+      "displayDate": "Nov 6, 2026",
+      "event": "University of Vermont",
+      "title": "Real-World AI: Practical Tools Across the Radiology Workflow.",
+      "note": "Department of Radiology",
+      "scope": "national",
+      "location": "Burlington, VT",
+      "lat": 44.4759,
+      "lng": -73.2121,
+      "conference": "University of Vermont",
+      "type": "Visiting Professor Grand Rounds",
+      "cvReference": "National 89"
     },
     {
       "title": "Right result, right moment: how monitoring turns radiology AI into everyday value",
@@ -180,11 +210,11 @@
       "id": "radequal-webinar-2026-12-15",
       "date": "2026-12-15",
       "displayDate": "Dec 15, 2026",
-      "event": "RadEqual Webinar",
+      "event": "Intelerad–RadEqual Webinar",
       "location": "Virtual",
       "type": "Panel",
       "scope": "national",
-      "conference": "RadEqual Webinar",
+      "conference": "Intelerad–RadEqual Webinar",
       "time": "2:00–3:00 PM EST",
       "participants": [
         "Doo FX",
@@ -195,7 +225,50 @@
         "Kottler N"
       ],
       "participantOrder": "alphabetical",
-      "showPeople": false
+      "showPeople": false,
+      "cvReference": "National 92"
+    },
+    {
+      "id": "emory-informatics-2027-01-13",
+      "date": "2027-01-13",
+      "displayDate": "Jan 13, 2027",
+      "event": "Emory University",
+      "conference": "Emory University",
+      "title": "Invited Informatics Lecture",
+      "note": "Radiology Residency Informatics Track · Department of Radiology",
+      "location": "Virtual",
+      "scope": "national",
+      "cvReference": "National 93"
+    },
+    {
+      "id": "ht-medica-2027-01-29-21",
+      "date": "2027-01-29",
+      "displayDate": "Jan 29, 2027",
+      "event": "Advanced Abdominal Imaging Course",
+      "conference": "HT Medica · Advanced Abdominal Imaging Course",
+      "title": "AI in Hepatobiliary and Pancreatic Imaging: What Is Ready for Clinical Practice?",
+      "location": "Madrid, Spain",
+      "scope": "international",
+      "cvReference": "International 21",
+      "locationPrecision": "city",
+      "lat": 40.4168,
+      "lng": -3.7038,
+      "locationSource": "Host city confirmed by user"
+    },
+    {
+      "id": "ht-medica-2027-01-29-22",
+      "date": "2027-01-29",
+      "displayDate": "Jan 29, 2027",
+      "event": "Advanced Abdominal Imaging Course",
+      "conference": "HT Medica · Advanced Abdominal Imaging Course",
+      "title": "Trustworthy AI in Abdominal Imaging: From Generative and Multimodal Models to Clinical Implementation.",
+      "location": "Madrid, Spain",
+      "scope": "international",
+      "cvReference": "International 22",
+      "locationPrecision": "city",
+      "lat": 40.4168,
+      "lng": -3.7038,
+      "locationSource": "Host city confirmed by user"
     },
     {
       "date": "2027-02-11",
@@ -305,25 +378,15 @@
   ],
   "speakingLocations": [
     {
-      "label": "New York, NY",
-      "lat": 40.7128,
-      "lng": -74.006,
-      "scope": "national",
-      "talkCount": 8
-    },
-    {
-      "label": "Palo Alto, CA",
-      "lat": 37.4419,
-      "lng": -122.143,
-      "scope": "national",
-      "talkCount": 3
-    },
-    {
       "label": "Baltimore, MD",
       "lat": 39.2904,
       "lng": -76.6122,
       "scope": "local",
-      "talkCount": 13
+      "talkCount": 16,
+      "scopes": [
+        "local",
+        "national"
+      ]
     },
     {
       "label": "North Bethesda, MD",
@@ -333,25 +396,25 @@
       "talkCount": 3
     },
     {
-      "label": "Washington, DC",
-      "lat": 38.9072,
-      "lng": -77.0369,
-      "scope": "national",
-      "talkCount": 9
-    },
-    {
-      "label": "San Diego, CA",
-      "lat": 32.7157,
-      "lng": -117.1611,
-      "scope": "national",
-      "talkCount": 6
-    },
-    {
       "label": "Chicago, IL",
       "lat": 41.8781,
       "lng": -87.6298,
       "scope": "national",
-      "talkCount": 16
+      "talkCount": 19
+    },
+    {
+      "label": "Philadelphia, PA",
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "scope": "national",
+      "talkCount": 1
+    },
+    {
+      "label": "Palo Alto, CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "scope": "national",
+      "talkCount": 1
     },
     {
       "label": "Austin, TX",
@@ -368,6 +431,20 @@
       "talkCount": 3
     },
     {
+      "label": "San Diego, CA",
+      "lat": 32.7157,
+      "lng": -117.1611,
+      "scope": "national",
+      "talkCount": 6
+    },
+    {
+      "label": "Nashville, TN",
+      "lat": 36.1627,
+      "lng": -86.7816,
+      "scope": "national",
+      "talkCount": 3
+    },
+    {
       "label": "Miami, FL",
       "lat": 25.7617,
       "lng": -80.1918,
@@ -375,18 +452,25 @@
       "talkCount": 2
     },
     {
+      "label": "Washington, DC",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "scope": "national",
+      "talkCount": 10
+    },
+    {
+      "label": "Arlington, VA",
+      "lat": 38.8816,
+      "lng": -77.091,
+      "scope": "national",
+      "talkCount": 1
+    },
+    {
       "label": "Boston, MA",
       "lat": 42.3601,
       "lng": -71.0589,
       "scope": "national",
-      "talkCount": 4
-    },
-    {
-      "label": "Pleasanton, CA",
-      "lat": 37.6624,
-      "lng": -121.8747,
-      "scope": "national",
-      "talkCount": 1
+      "talkCount": 2
     },
     {
       "label": "Richmond, VA",
@@ -424,11 +508,18 @@
       "talkCount": 3
     },
     {
-      "label": "Pittsburgh, PA",
-      "lat": 40.4406,
-      "lng": -79.9959,
+      "label": "Portland, OR",
+      "lat": 45.5152,
+      "lng": -122.6784,
       "scope": "national",
-      "talkCount": 5
+      "talkCount": 1
+    },
+    {
+      "label": "Silver Spring, MD",
+      "lat": 38.9907,
+      "lng": -77.0261,
+      "scope": "national",
+      "talkCount": 2
     },
     {
       "label": "East Lansing, MI",
@@ -438,11 +529,32 @@
       "talkCount": 2
     },
     {
-      "label": "Nashville, TN",
-      "lat": 36.1627,
-      "lng": -86.7816,
+      "label": "New York, NY",
+      "lat": 40.7128,
+      "lng": -74.006,
       "scope": "national",
-      "talkCount": 2
+      "talkCount": 3
+    },
+    {
+      "label": "Pittsburgh, PA",
+      "lat": 40.4406,
+      "lng": -79.9959,
+      "scope": "national",
+      "talkCount": 5
+    },
+    {
+      "label": "National Harbor, MD",
+      "lat": 38.7826,
+      "lng": -77.0164,
+      "scope": "national",
+      "talkCount": 1
+    },
+    {
+      "label": "Burlington, VT",
+      "lat": 44.4759,
+      "lng": -73.2121,
+      "scope": "national",
+      "talkCount": 3
     },
     {
       "label": "Accra, Ghana",
@@ -455,13 +567,6 @@
       "label": "Toronto, Canada",
       "lat": 43.6532,
       "lng": -79.3832,
-      "scope": "international",
-      "talkCount": 1
-    },
-    {
-      "label": "Cambridge, United Kingdom",
-      "lat": 52.2053,
-      "lng": 0.1218,
       "scope": "international",
       "talkCount": 1
     },
@@ -497,25 +602,17 @@
       "label": "Strasbourg, France",
       "lat": 48.5734,
       "lng": 7.7521,
-      "scope": "international"
+      "scope": "international",
+      "talkCount": 2
     },
     {
       "label": "Crete, Greece",
       "lat": 35.2401,
       "lng": 24.8093,
-      "scope": "international"
-    },
-    {
-      "label": "Carlsbad, CA",
-      "lat": 33.1581,
-      "lng": -117.3506,
-      "scope": "national"
-    },
-    {
-      "label": "Salt Lake City, UT",
-      "lat": 40.7608,
-      "lng": -111.891,
-      "scope": "national"
+      "scope": "international",
+      "talkCount": 1
     }
-  ]
+  ],
+  "speakingLocationsAsOf": "2026-12-04",
+  "talksCvSnapshot": "2026-12-04"
 }

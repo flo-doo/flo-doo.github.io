@@ -9,8 +9,8 @@
   "notes": [
     "One numbered CV entry is one presentation; co-moderated and panel sessions retain the CV classification.",
     "Explicitly virtual presentations count as talks but never as physical map visits.",
-    "Spain is country-only in the CV; no city or travel itinerary inferred.",
-    "Local presentations and travel-emissions records were not re-audited."
+    "Local presentations and travel-emissions records were not re-audited.",
+    "HT Medica host city is Madrid, Spain, confirmed by user; original CV wording retained in sourceText."
   ],
   "records": [
     {
@@ -1089,18 +1089,20 @@
       "cvItem": 21,
       "sourceText": "Doo FX. “AI in Hepatobiliary and Pancreatic Imaging: What Is Ready for Clinical Practice?” Advanced Abdominal Imaging Course, HT Medica, Spain, Jan 29, 2027",
       "delivery": "in-person",
-      "location": "Spain",
-      "hostLocation": "Spain",
-      "includedInCompletedSnapshot": false
+      "location": "Madrid, Spain",
+      "hostLocation": "Madrid, Spain",
+      "includedInCompletedSnapshot": false,
+      "locationSource": "Host city confirmed by user; CV specifies Spain only"
     },
     {
       "scope": "international",
       "cvItem": 22,
       "sourceText": "Doo FX. “Trustworthy AI in Abdominal Imaging: From Generative and Multimodal Models to Clinical Implementation.” Advanced Abdominal Imaging Course, HT Medica, Spain, Jan 29, 2027.",
       "delivery": "in-person",
-      "location": "Spain",
-      "hostLocation": "Spain",
-      "includedInCompletedSnapshot": false
+      "location": "Madrid, Spain",
+      "hostLocation": "Madrid, Spain",
+      "includedInCompletedSnapshot": false,
+      "locationSource": "Host city confirmed by user; CV specifies Spain only"
     }
   ]
 }

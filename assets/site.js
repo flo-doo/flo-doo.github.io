@@ -152,6 +152,31 @@
   }
 
   async function renderSpeakingMap(data, upcoming) {
+
+    // CV speaking-map snapshot: roll completed events forward without double counting.
+    if (data.speakingLocationsAsOf) {
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const locations = (data.speakingLocations || []).map(p => ({...p}));
+      const keyFor = (lat, lng) => `${Number(lat).toFixed(3)},${Number(lng).toFixed(3)}`;
+      const byKey = new Map(locations.map(p => [keyFor(p.lat, p.lng), p]));
+      for (const event of data.events || []) {
+        if (event.date <= data.speakingLocationsAsOf || eventDateEnd(event.date) >= today) continue;
+        if (/virtual/i.test(event.location || '') || event.lat == null || event.lng == null) continue;
+        const lat = Number(event.lat), lng = Number(event.lng);
+        if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
+        const key = keyFor(lat, lng);
+        if (!byKey.has(key)) {
+          const point = {label: event.conferenceLocation || event.location, lat, lng,
+            scope: event.scope, talkCount: 0};
+          byKey.set(key, point);
+          locations.push(point);
+        }
+        const point = byKey.get(key);
+        point.talkCount = Number(point.talkCount || 0) + 1;
+      }
+      data = {...data, speakingLocations: locations};
+    }
     const el = document.getElementById('speaking-map');
     if (!el || !window.L) return;
 
