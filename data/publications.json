@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "count": 72,
   "publications": [
     {
@@ -42,7 +42,7 @@
       "url": "https://doi.org/10.2196/preprints.117088",
       "citation": "Klitzman R, Binkley C, Appelbaum PS, Lopez O, Doo F, Stahlberg E, Berlinger N, Chung C, Hudson FD. Informed Consent for Biomedical Digital Twin Research: A Risk-Stratified Lifecycle Framework (Preprint). 2026 Nov 16. doi: 10.2196/preprints.117088.",
       "work_type": "posted-content",
-      "source": "ORCID + Crossref DOI",
+      "source": "Curated bibliography (human-reviewed)",
       "tags": [
         "trustworthy-human-ai"
       ],
