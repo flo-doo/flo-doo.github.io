@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "generatedAt": "2026-12-02T06:10:26+00:00",
+  "generatedAt": "2026-12-31T17:41:37+00:00",
   "factorYear": 2026,
   "summary": {
     "pastKgCo2e": 14549.8,
@@ -237,7 +237,7 @@
           "kgCo2e": 368.2
         }
       ],
-      "note": "Three listed sessions are treated as one Salt Lake City trip."
+      "note": "All listed AAR sessions and the poster are treated as one Salt Lake City trip."
     },
     {
       "id": "brown-2027",
