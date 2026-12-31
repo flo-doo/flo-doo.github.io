@@ -48,7 +48,7 @@
 
   async function render() {
     try {
-      const response = await fetch('data/travel-emissions-cache.json', {cache: 'no-cache'});
+      const response = await fetch('data/travel-emissions-cache.json');
       if (!response.ok) throw new Error(`${response.status} travel-emissions-cache.json`);
       const data = await response.json();
       if (data.status !== 'ready') {

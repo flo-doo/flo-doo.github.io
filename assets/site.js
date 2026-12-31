@@ -142,7 +142,7 @@
   }[c]));
 
   async function loadJSON(path) {
-    const r = await fetch(path, {cache: 'no-cache'});
+    const r = await fetch(path);
     if (!r.ok) throw new Error(`${r.status} ${path}`);
     return r.json();
   }
@@ -217,8 +217,8 @@
       loadJSON('assets/ne_land_lowres.geojson').then(land => {
         if (speakingMap !== mapInstance) return;
         L.geoJSON(land, {interactive: false, style: {
-          color: cssVar('--rule'), weight: 0.45, opacity: 0.22,
-          fillColor: cssVar('--muted'), fillOpacity: 0.025
+          color: cssVar('--rule'), weight: 0.7, opacity: 0.45,
+          fillColor: cssVar('--muted'), fillOpacity: 0.14
         }}).addTo(mapInstance);
       }).catch(() => {});
     });
@@ -697,7 +697,7 @@
     const priorBlock = document.getElementById('prior-editorships-block');
     if (!current || !prior) return;
 
-    const roles = Array.from(document.querySelectorAll('[data-editorial-role][data-end]'));
+    const roles = Array.from(document.querySelectorAll('[data-editorial-role]'));
     if (!roles.length) return;
 
     const now = new Date();
@@ -707,16 +707,31 @@
     const priorRoles = [];
 
     roles.forEach(role => {
-      const end = new Date(`${role.dataset.end}T23:59:59`);
-      const isPrior = end < today;
-      const display = role.dataset.endDisplay || role.dataset.end;
       const status = role.querySelector('.editorial-status');
-      if (status) status.textContent = `${isPrior ? 'ended' : 'through'} ${display}`;
-      (isPrior ? priorRoles : currentRoles).push(role);
+      if (role.dataset.end) {
+        const end = new Date(`${role.dataset.end}T23:59:59`);
+        const isPrior = end < today;
+        const display = role.dataset.endDisplay || role.dataset.end;
+        if (status) status.textContent = `${isPrior ? 'ended' : 'through'} ${display}`;
+        (isPrior ? priorRoles : currentRoles).push(role);
+      } else if (role.dataset.start) {
+        const start = new Date(`${role.dataset.start}T00:00:00`);
+        const isUpcoming = start > today;
+        const display = role.dataset.startDisplay || role.dataset.start;
+        if (status) status.textContent = isUpcoming ? `starting ${display}` : `${display}–present`;
+        currentRoles.push(role);
+      } else {
+        currentRoles.push(role);
+      }
     });
 
     currentRoles
-      .sort((a, b) => (a.dataset.end || '').localeCompare(b.dataset.end || ''))
+      .sort((a, b) => {
+        const aOngoing = !a.dataset.end;
+        const bOngoing = !b.dataset.end;
+        if (aOngoing !== bOngoing) return aOngoing ? -1 : 1;
+        return (a.dataset.end || a.dataset.start || '').localeCompare(b.dataset.end || b.dataset.start || '');
+      })
       .forEach(role => current.appendChild(role));
     priorRoles
       .sort((a, b) => (b.dataset.end || '').localeCompare(a.dataset.end || ''))
