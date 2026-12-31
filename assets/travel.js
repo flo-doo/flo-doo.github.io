@@ -8,6 +8,44 @@
     return value >= 1000 ? `${(value / 1000).toFixed(1)} t` : `${Math.round(value)} kg`;
   };
 
+  // Reuse cached per-trip emissions; only the date-based grouping changes here.
+  // No flight distances, itineraries, or emission factors are inferred in the browser.
+  function currentTravelSummary(data, now = new Date()) {
+    if (!Array.isArray(data.trips)) return data.summary || {};
+    const dayKey = date => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+    const today = dayKey(now);
+    let past = 0, upcoming = 0, estimated = 0, unestimated = 0;
+    for (const trip of data.trips) {
+      if (trip.included === false || (trip.mode || 'flight') !== 'flight') continue;
+      const kg = trip.kgCo2e;
+      if (typeof kg !== 'number' || !Number.isFinite(kg) || kg < 0) {
+        unestimated += 1;
+        continue;
+      }
+      let status = String(trip.status || 'past').toLowerCase();
+      if (typeof trip.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(trip.date)) {
+        const date = new Date(`${trip.date}T00:00:00`);
+        if (Number.isFinite(date.getTime()) && dayKey(date) === trip.date) {
+          // Match the Python cache builder: the dated trip is past on that day.
+          status = trip.date <= today ? 'past' : 'upcoming';
+        }
+      }
+      if (status === 'upcoming') upcoming += kg;
+      else past += kg;
+      estimated += 1;
+    }
+    const round1 = value => Math.round(value * 10) / 10;
+    const treeKg = Number(data.methodology?.epaKgCo2PerUrbanTreeSeedling10yr);
+    return {
+      pastKgCo2e: round1(past),
+      upcomingKgCo2e: round1(upcoming),
+      pastTreeSeedlings10yr: treeKg > 0 && Number.isFinite(treeKg) ? round1(past / treeKg) : NaN,
+      upcomingTreeSeedlings10yr: treeKg > 0 && Number.isFinite(treeKg) ? round1(upcoming / treeKg) : NaN,
+      estimatedTrips: estimated,
+      unestimatedTrips: unestimated
+    };
+  }
+
   async function render() {
     try {
       const response = await fetch('data/travel-emissions-cache.json', {cache: 'no-cache'});
@@ -18,7 +56,7 @@
         return;
       }
 
-      const summary = data.summary || {};
+      const summary = currentTravelSummary(data);
       const treeCount = Number(summary.pastTreeSeedlings10yr);
       const treeText = Number.isFinite(treeCount) ? `~${Math.round(treeCount)}` : '--';
       const unestimated = Number(summary.unestimatedTrips || 0);

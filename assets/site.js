@@ -151,6 +151,16 @@
     return new Date(`${date}T23:59:59`);
   }
 
+  const isSpeakingEvent = e => e.countsAsTalk !== false && !/poster/i.test(e.type || '');
+  const hasPhysicalLocation = e => !/virtual/i.test(e.location || '') &&
+    e.lat != null && e.lng != null &&
+    String(e.lat).trim() !== '' && String(e.lng).trim() !== '' &&
+    Number.isFinite(Number(e.lat)) && Number.isFinite(Number(e.lng)) &&
+    Math.abs(Number(e.lat)) <= 90 && Math.abs(Number(e.lng)) <= 180;
+  const eventEnd = e => eventDateEnd(e.endDate || e.date);
+  const compareEvents = (a, b) => a.date.localeCompare(b.date) ||
+    (a.startTime || '').localeCompare(b.startTime || '');
+
   async function renderSpeakingMap(data, upcoming) {
 
     // CV speaking-map snapshot: roll completed events forward without double counting.
@@ -161,8 +171,8 @@
       const keyFor = (lat, lng) => `${Number(lat).toFixed(3)},${Number(lng).toFixed(3)}`;
       const byKey = new Map(locations.map(p => [keyFor(p.lat, p.lng), p]));
       for (const event of data.events || []) {
-        if (event.date <= data.speakingLocationsAsOf || eventDateEnd(event.date) >= today) continue;
-        if (/virtual/i.test(event.location || '') || event.lat == null || event.lng == null) continue;
+        if (!isSpeakingEvent(event) || !hasPhysicalLocation(event)) continue;
+        if (event.date <= data.speakingLocationsAsOf || eventEnd(event) >= today) continue;
         const lat = Number(event.lat), lng = Number(event.lng);
         if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
         const key = keyFor(lat, lng);
@@ -218,6 +228,7 @@
     const upcomingByLocation = new Map();
 
     upcoming.forEach(e => {
+      if (!isSpeakingEvent(e) || !hasPhysicalLocation(e)) return;
       const y = Number(e.lat), x = Number(e.lng);
       if (!Number.isFinite(y) || !Number.isFinite(x)) return;
       const key = coordinateKey(y, x);
@@ -430,8 +441,8 @@
       const data = await loadJSON('data/events.json');
       const today = new Date();
       today.setHours(0, 0, 0, 0);
-      const events = (data.events || []).slice().sort((a, b) => a.date.localeCompare(b.date));
-      const upcoming = events.filter(e => eventDateEnd(e.date) >= today);
+      const events = (data.events || []).slice().sort(compareEvents);
+      const upcoming = events.filter(e => eventEnd(e) >= today);
 
       if (eventsEl) {
         if (!upcoming.length) {
@@ -453,12 +464,12 @@
           });
 
           eventsEl.innerHTML = groups.map(group => {
-            const items = group.items.slice().sort((a,b) => a.date.localeCompare(b.date));
+            const items = group.items.slice().sort(compareEvents);
             const locations = [...new Set(items.map(e => e.conferenceLocation || e.location).filter(Boolean))];
             const groupMeta = locations.map(location => {
               const locatedItem = items.find(e =>
                 (e.conferenceLocation || e.location) === location &&
-                Number.isFinite(Number(e.lat)) && Number.isFinite(Number(e.lng))
+                isSpeakingEvent(e) && hasPhysicalLocation(e)
               );
               if (!locatedItem) return `<span class="event-location-tag">${esc(location)}</span>`;
               return `<button class="event-location-tag event-location-focus" data-map-lat="${Number(locatedItem.lat)}" data-map-lng="${Number(locatedItem.lng)}" type="button">${esc(location)}</button>`;
@@ -510,8 +521,8 @@
           international: Number(baseline.counts?.international || 0)
         };
         for (const e of events) {
-          if (!e.scope || !(e.scope in counts)) continue;
-          if (e.date > baseline.asOf && eventDateEnd(e.date) < today) counts[e.scope] += 1;
+          if (!isSpeakingEvent(e) || !e.scope || !(e.scope in counts)) continue;
+          if (e.date > baseline.asOf && eventEnd(e) < today) counts[e.scope] += 1;
         }
         const labels = {local: 'Local', national: 'National', international: 'International'};
         countsEl.innerHTML = ['local', 'national', 'international']

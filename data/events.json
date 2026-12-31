@@ -229,16 +229,17 @@
       "cvReference": "National 92"
     },
     {
-      "id": "emory-informatics-2027-01-13",
+      "id": "stanford-radiology-2027-01-13",
       "date": "2027-01-13",
       "displayDate": "Jan 13, 2027",
-      "event": "Emory University",
-      "conference": "Emory University",
-      "title": "Invited Informatics Lecture",
-      "note": "Radiology Residency Informatics Track · Department of Radiology",
-      "location": "Virtual",
+      "event": "Stanford University",
+      "conference": "Stanford University",
+      "title": "AI Isn’t Everything: Translating Human–AI Systems to Scale for All Generations",
+      "note": "Department of Radiology",
+      "location": "Palo Alto, CA",
       "scope": "national",
-      "cvReference": "National 93"
+      "lat": 37.4419,
+      "lng": -122.143
     },
     {
       "id": "ht-medica-2027-01-29-21",
@@ -271,16 +272,32 @@
       "locationSource": "Host city confirmed by user"
     },
     {
+      "id": "emory-informatics-2027-01-13",
+      "date": "2027-02-10",
+      "displayDate": "Feb 10, 2027",
+      "event": "Emory University",
+      "conference": "Emory University",
+      "title": "Invited Informatics Lecture",
+      "note": "Radiology Residency Informatics Track · Department of Radiology",
+      "location": "Virtual",
+      "scope": "national",
+      "time": "11:00 AM–12:00 PM",
+      "startTime": "11:00",
+      "type": "Invited lecture",
+      "hostLocation": "Atlanta, GA"
+    },
+    {
       "date": "2027-02-11",
       "displayDate": "Feb 11, 2027",
-      "event": "Johns Hopkins",
+      "event": "Johns Hopkins University School of Medicine",
       "title": "Grand Rounds",
       "scope": "national",
       "location": "Baltimore, MD",
       "lat": 39.2904,
       "lng": -76.6122,
-      "conference": "Johns Hopkins",
-      "note": "Department of Radiology"
+      "conference": "Johns Hopkins University School of Medicine",
+      "note": "Department of Radiology",
+      "type": "Grand Rounds"
     },
     {
       "date": "2027-03-01",
@@ -288,7 +305,7 @@
       "event": "Society of Abdominal Radiology (SAR) Annual Meeting",
       "location": "Carlsbad, CA",
       "type": "Invited talk",
-      "title": "You vs. the Machine: A Case-based Introduction to Trustworthy Abdominal Imaging AI",
+      "title": "You vs. the Machine: A Case-Based Introduction to Trustworthy Abdominal Imaging AI.",
       "time": "11:45 AM–12:15 PM",
       "url": "https://abdominalradiology.org/sar-subpages/annual-meeting/",
       "scope": "national",
@@ -302,34 +319,34 @@
         "Tonascia M"
       ],
       "participantOrder": "alphabetical",
-      "showPeople": false
+      "showPeople": false,
+      "startTime": "11:45"
     },
     {
-      "date": "2027-04-14",
-      "displayDate": "Apr 14, 2027",
+      "id": "aar-ai2practice-poster-2027",
+      "date": "2027-04-13",
+      "endDate": "2027-04-16",
+      "displayDate": "Apr 13–16, 2027",
       "event": "Association for Academic Radiology (AAR) Annual Meeting",
-      "location": "Salt Lake City, UT",
-      "type": "Invited session",
-      "title": "AI for Coding and Data Analysis: From Dataset to Insight",
-      "time": "4:30–6:00 PM",
-      "url": "https://www.aur.org/annual-meeting",
-      "scope": "national",
-      "lat": 40.7608,
-      "lng": -111.891,
       "conference": "Association for Academic Radiology (AAR) Annual Meeting 2027",
-      "conferenceUrl": "https://www.aur.org/annual-meeting",
-      "participants": [
-        "Peacock J",
-        "Richards T",
-        "Tippareddy C",
-        "Zhang ZJ"
+      "location": "Salt Lake City, UT",
+      "type": "Educational poster",
+      "title": "Making AI Accessible to All Radiologists: The AI2Practice Curriculum.",
+      "authors": [
+        "Li S",
+        "Andriole K",
+        "Chang P",
+        "Grimm L",
+        "Heilbrun ME",
+        "Krupinski E",
+        "Klontzas M",
+        "Amiruddin R",
+        "Kadom N",
+        "Doo FX"
       ],
-      "moderators": [
-        "Faraji N",
-        "Zhang ZJ"
-      ],
-      "showPeople": false,
-      "note": "Part of “AI Enabled Radiology Research”"
+      "countsAsTalk": false,
+      "note": "Meeting dates; individual poster presentation date/time not specified.",
+      "conferenceUrl": "https://www.aur.org/annual-meeting"
     },
     {
       "date": "2027-04-14",
@@ -345,7 +362,86 @@
       "lng": -111.891,
       "conference": "Association for Academic Radiology (AAR) Annual Meeting 2027",
       "conferenceUrl": "https://www.aur.org/annual-meeting",
-      "showPeople": false
+      "showPeople": false,
+      "startTime": "09:30"
+    },
+    {
+      "id": "aar-ai-assistant-workshop-2027-04-14",
+      "date": "2027-04-14",
+      "displayDate": "Apr 14, 2027",
+      "event": "Association for Academic Radiology (AAR) Annual Meeting",
+      "location": "Salt Lake City, UT",
+      "url": "https://www.aur.org/annual-meeting",
+      "scope": "national",
+      "lat": 40.7608,
+      "lng": -111.891,
+      "conference": "Association for Academic Radiology (AAR) Annual Meeting 2027",
+      "conferenceUrl": "https://www.aur.org/annual-meeting",
+      "showPeople": false,
+      "type": "Moderator · Hands-on workshop",
+      "title": "Build Your First AI Assistant: A No-Code, Hands-On Workshop",
+      "time": "1:00–3:00 PM",
+      "startTime": "13:00",
+      "participants": [
+        "Deng F",
+        "Price WN",
+        "Rubin G",
+        "Wald C"
+      ],
+      "participantOrder": "alphabetical",
+      "moderators": [
+        "Doo FX"
+      ]
+    },
+    {
+      "date": "2027-04-14",
+      "displayDate": "Apr 14, 2027",
+      "event": "Association for Academic Radiology (AAR) Annual Meeting",
+      "location": "Salt Lake City, UT",
+      "type": "Invited session",
+      "title": "AI for Coding and Data Analysis: From Dataset to Insight",
+      "time": "5:15–5:30 PM",
+      "url": "https://www.aur.org/annual-meeting",
+      "scope": "national",
+      "lat": 40.7608,
+      "lng": -111.891,
+      "conference": "Association for Academic Radiology (AAR) Annual Meeting 2027",
+      "conferenceUrl": "https://www.aur.org/annual-meeting",
+      "participants": [
+        "Doo FX",
+        "Peacock J",
+        "Richards T",
+        "Tippareddy C",
+        "Zhang ZJ"
+      ],
+      "moderators": [
+        "Faraji N",
+        "Zhang ZJ"
+      ],
+      "showPeople": false,
+      "note": "Part of “AI-Enabled Radiology Research” (RRA)",
+      "startTime": "17:15"
+    },
+    {
+      "id": "aar-ai-challenge-finale-2027-04-15",
+      "date": "2027-04-15",
+      "displayDate": "Apr 15, 2027",
+      "event": "Association for Academic Radiology (AAR) Annual Meeting",
+      "location": "Salt Lake City, UT",
+      "url": "https://www.aur.org/annual-meeting",
+      "scope": "national",
+      "lat": 40.7608,
+      "lng": -111.891,
+      "conference": "Association for Academic Radiology (AAR) Annual Meeting 2027",
+      "conferenceUrl": "https://www.aur.org/annual-meeting",
+      "showPeople": false,
+      "type": "Moderator",
+      "title": "Game On! Interactive AI Learning & the AAR 2027 Challenge Finale",
+      "time": "1:00–3:00 PM",
+      "startTime": "13:00",
+      "moderators": [
+        "Doo FX"
+      ]
     },
     {
       "date": "2027-04-16",
@@ -361,19 +457,52 @@
       "lng": -111.891,
       "conference": "Association for Academic Radiology (AAR) Annual Meeting 2027",
       "conferenceUrl": "https://www.aur.org/annual-meeting",
-      "showPeople": false
+      "showPeople": false,
+      "startTime": "09:30",
+      "participants": [
+        "Doo FX",
+        "Mongan J",
+        "Towbin A"
+      ],
+      "participantOrder": "alphabetical",
+      "moderators": [
+        "Gichoya J"
+      ]
+    },
+    {
+      "id": "acts-workflow-pe-ai-poster-2027",
+      "date": "2027-04-20",
+      "endDate": "2027-04-23",
+      "displayDate": "Apr 20–23, 2027",
+      "event": "ACTS Translational Science 2027 Annual Meeting",
+      "conference": "ACTS Translational Science 2027 Annual Meeting",
+      "location": "Washington, DC",
+      "type": "Scientific poster",
+      "title": "When AI Meets the Workflow: Real-World Evaluation of Pulmonary Embolism AI.",
+      "authors": [
+        "Doo FX",
+        "Shah N",
+        "Jeudy J",
+        "Kulkarni P",
+        "Davis EM",
+        "Maron BA",
+        "Huang H"
+      ],
+      "countsAsTalk": false,
+      "note": "Meeting dates; individual poster presentation date/time not specified."
     },
     {
       "date": "2027-05-12",
       "displayDate": "May 12, 2027",
-      "event": "Brown University",
+      "event": "Warren Alpert Medical School of Brown University",
       "title": "Grand Rounds",
       "scope": "national",
       "location": "Providence, RI",
       "lat": 41.824,
       "lng": -71.4128,
-      "conference": "Brown University",
-      "note": "Department of Radiology"
+      "conference": "Warren Alpert Medical School of Brown University",
+      "note": "Department of Radiology",
+      "type": "Grand Rounds"
     }
   ],
   "speakingLocations": [

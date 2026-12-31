@@ -5,12 +5,13 @@ on:
   push:
     branches:
       - main
+    # Refresh on relevant edits, not on a calendar schedule.
     paths:
+      - "data/events.json"
       - "data/travel-emissions.json"
       - "data/flight-emission-factors-2026.json"
       - "scripts/update_travel_emissions.py"
-  schedule:
-    - cron: "47 8 * * *"
+      - ".github/workflows/update-travel-emissions.yml"
 
 permissions:
   contents: write
