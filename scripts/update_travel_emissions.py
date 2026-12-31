@@ -18,6 +18,8 @@ import json
 import math
 from pathlib import Path
 
+from travel_origins import origin_for_trip
+
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "data" / "travel-emissions.json"
 FACTORS = ROOT / "data" / "flight-emission-factors-2026.json"
@@ -27,6 +29,10 @@ EPA_TREE_KG_CO2 = 60.0
 # Airport coordinates used only for great-circle distance. The travel-update workflow
 # also permits one-off destination coordinates for airports not listed here.
 AIRPORTS = {
+    "PDX": (45.5898, -122.5951),
+    "BHM": (33.5629, -86.7535),
+    "PHL": (39.8729, -75.2437),
+    "MAD": (40.4983, -3.5676),
     "IAD": (38.9531, -77.4565),
     "DCA": (38.8512, -77.0402),
     "BWI": (39.1754, -76.6683),
@@ -87,7 +93,9 @@ def haversine_km(a, b) -> float:
 def normalize_trip(raw: dict, defaults: dict, overrides: dict) -> dict:
     trip = copy.deepcopy(raw)
     trip.setdefault("mode", "flight")
-    trip.setdefault("origin", defaults.get("origin", "IAD"))
+    trip["origin"], origin_note = origin_for_trip(raw, defaults)
+    if not raw.get("segments"):
+        trip["assumption"] = " ".join(filter(None, [trip.get("assumption"), origin_note]))
     trip.setdefault("cabin", defaults.get("cabin", "ECONOMY"))
     trip.setdefault("roundTrip", defaults.get("roundTrip", True))
     trip.setdefault("included", True)
@@ -178,7 +186,8 @@ def estimate_segment(segment: dict, factors_doc: dict):
 def compute(today: dt.date):
     ledger = load_json(LEDGER, {}) or {}
     factors_doc = load_json(FACTORS, {}) or {}
-    defaults = ledger.get("defaults") or {}
+    defaults = dict(ledger.get("defaults") or {})
+    defaults["originPeriods"] = ledger.get("originPeriods") or []
     overrides = ledger.get("knownCabinOverrides") or {}
 
     past = 0.0
@@ -197,6 +206,9 @@ def compute(today: dt.date):
             "included": bool(trip.get("included", True)),
             "mode": trip.get("mode", "flight"),
         }
+        for key in ("cvReferences", "evidenceStatus", "endDate"):
+            if key in trip:
+                result[key] = copy.deepcopy(trip[key])
         if not result["included"] or result["mode"] != "flight":
             result["kgCo2e"] = None
             result["note"] = trip.get("note") or "Excluded from flight footprint."

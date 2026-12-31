@@ -26,9 +26,6 @@
 <script>
     try { if (localStorage.getItem('florence-doo-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}
   </script>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css" rel="stylesheet"/>
 <link href="assets/styles.css?v=20261019g" rel="stylesheet"/>
 <link href="assets/travel.css?v=20261019d" rel="stylesheet"/>
 <script type="application/ld+json">
@@ -226,6 +223,7 @@
   ]
 }
   </script>
+<link href="assets/performance.css?v=20261231perf1" rel="stylesheet"/>
 </head>
 <body class="home-page">
 <a class="skip-link" href="#research">Skip to content</a>
@@ -261,7 +259,7 @@
 <div class="hero-stage">
 <div aria-hidden="true" class="hero-stage-background">
 <picture>
-<source srcset="assets/images/clinical-ai-background.webp" type="image/webp"/>
+<source srcset="assets/images/clinical-ai-background-800.webp 800w, assets/images/clinical-ai-background-1200.webp 1200w, assets/images/clinical-ai-background.webp 1800w" sizes="100vw" type="image/webp"/>
 <img alt="" src="assets/images/clinical-ai-background.jpg"/>
 </picture>
 </div>
@@ -275,7 +273,7 @@
 <p class="lede">I study how emerging AI systems can be safely translated into clinical practice.</p>
 </div>
 <figure class="portrait-wrap">
-<img alt="Portrait of Florence X. Doo" class="portrait" src="assets/images/florence-doo.jpg"/>
+<img alt="Portrait of Florence X. Doo" class="portrait" src="assets/images/florence-doo-800.webp" srcset="assets/images/florence-doo-400.webp 400w, assets/images/florence-doo-800.webp 800w" sizes="(max-width: 680px) 280px, 320px" width="800" height="1000" decoding="async" fetchpriority="high"/>
 </figure>
 <div class="hero-action-bar">
 <div class="hero-links">
@@ -284,12 +282,12 @@
 <div class="hero-connect">
 <span class="hero-connect-label">Connect <span class="connect-direction" aria-hidden="true">→</span></span>
 <nav aria-label="Connect with Florence X. Doo" class="profile-icon-links">
-<a aria-label="Email Florence X. Doo" href="mailto:fdoo@som.umaryland.edu"><span class="connect-icon"><i aria-hidden="true" class="fa-solid fa-envelope"></i></span><span class="connect-text">Email</span></a>
-<a aria-label="LinkedIn" href="https://www.linkedin.com/in/flodoo/" rel="noreferrer" target="_blank"><span class="connect-icon"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></span><span class="connect-text">LinkedIn</span></a>
-<a aria-label="X / Twitter" href="https://twitter.com/flo_doo" rel="noreferrer" target="_blank"><span class="connect-icon"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></span><span class="connect-text">Twitter</span></a>
-<a aria-label="Google Scholar" href="https://scholar.google.com/citations?user=B7Ig9cwAAAAJ&amp;hl=en" rel="noreferrer" target="_blank"><span class="connect-icon"><i aria-hidden="true" class="fa-solid fa-graduation-cap"></i></span><span class="connect-text">Google Scholar</span></a>
-<a aria-label="ORCID" href="https://orcid.org/0000-0001-6519-5222" rel="noreferrer" target="_blank"><span class="connect-icon"><i aria-hidden="true" class="fa-brands fa-orcid"></i></span><span class="connect-text">ORCID</span></a>
-<a aria-label="ResearchGate" href="https://www.researchgate.net/profile/Florence-Doo" rel="noreferrer" target="_blank"><span class="connect-icon"><i aria-hidden="true" class="fa-brands fa-researchgate"></i></span><span class="connect-text">ResearchGate</span></a>
+<a aria-label="Email Florence X. Doo" href="mailto:fdoo@som.umaryland.edu"><span class="connect-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M2 4h20v16H2zM3 5l9 8 9-8" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span class="connect-text">Email</span></a>
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/flodoo/" rel="noreferrer" target="_blank"><span class="connect-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M3 8h4v13H3zm2-6a2 2 0 1 1 0 4 2 2 0 0 1 0-4M10 8h4v2c1-2 7-4 7 3v8h-4v-7c0-3-3-3-3 0v7h-4z"/></svg></span><span class="connect-text">LinkedIn</span></a>
+<a aria-label="X / Twitter" href="https://twitter.com/flo_doo" rel="noreferrer" target="_blank"><span class="connect-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M3 3l18 18M21 3L3 21" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></span><span class="connect-text">Twitter</span></a>
+<a aria-label="Google Scholar" href="https://scholar.google.com/citations?user=B7Ig9cwAAAAJ&amp;hl=en" rel="noreferrer" target="_blank"><span class="connect-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M1 8l11-5 11 5-11 5zm4 4v6q7 5 14 0v-6l-7 3z"/><path d="M22 8v10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span><span class="connect-text">Google Scholar</span></a>
+<a aria-label="ORCID" href="https://orcid.org/0000-0001-6519-5222" rel="noreferrer" target="_blank"><span class="connect-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="4" y="16" fill="currentColor" font-size="12" font-family="Arial,sans-serif" font-weight="bold">iD</text></svg></span><span class="connect-text">ORCID</span></a>
+<a aria-label="ResearchGate" href="https://www.researchgate.net/profile/Florence-Doo" rel="noreferrer" target="_blank"><span class="connect-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><text x="1" y="19" fill="currentColor" font-size="19" font-family="Georgia,serif" font-weight="bold">R</text><text x="15" y="9" fill="currentColor" font-size="9" font-family="Georgia,serif">G</text></svg></span><span class="connect-text">ResearchGate</span></a>
 </nav>
 </div>
 </div>
@@ -549,10 +547,8 @@
 
 </main>
 <footer><p>© <span id="year"></span> Florence X. Doo</p><p>Clinical AI · Radiology · Informatics</p></footer>
-<script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
-<script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
-<script defer="" src="assets/hero-particles.js?v=20260922a"></script>
-<script defer="" src="assets/site.js?v=20261231a"></script>
+<script src="assets/performance.js?v=20261231perf1"></script>
+<script defer="" src="assets/site.js?v=20261231perf1"></script>
 <script defer="" src="assets/travel.js?v=20261231a"></script>
 </body>
 </html>

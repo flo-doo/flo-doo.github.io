@@ -188,7 +188,10 @@
       data = {...data, speakingLocations: locations};
     }
     const el = document.getElementById('speaking-map');
-    if (!el || !window.L) return;
+    if (!el) return;
+    if (window.florencePerformance) await window.florencePerformance.loadMap();
+    if (!window.L) throw new Error('Interactive map library unavailable.');
+    el.querySelector('.map-load-state')?.remove();
 
     if (speakingMap) {
       speakingMap.remove();
@@ -204,24 +207,21 @@
       attributionControl: true
     });
 
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    const mapInstance = speakingMap;
+    const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(speakingMap);
-
-    try {
-      const land = await loadJSON('assets/ne_land_lowres.geojson');
-      L.geoJSON(land, {
-        interactive: false,
-        style: {
-          color: cssVar('--rule'),
-          weight: 0.45,
-          opacity: 0.22,
-          fillColor: cssVar('--muted'),
-          fillOpacity: 0.025
-        }
-      }).addTo(speakingMap);
-    } catch (_) {}
+    // Natural Earth is a tile-failure fallback, not a blocking map download.
+    tiles.once('tileerror', () => {
+      loadJSON('assets/ne_land_lowres.geojson').then(land => {
+        if (speakingMap !== mapInstance) return;
+        L.geoJSON(land, {interactive: false, style: {
+          color: cssVar('--rule'), weight: 0.45, opacity: 0.22,
+          fillColor: cssVar('--muted'), fillOpacity: 0.025
+        }}).addTo(mapInstance);
+      }).catch(() => {});
+    });
 
     const points = [];
     const coordinateKey = (lat, lng) => `${Number(lat).toFixed(3)},${Number(lng).toFixed(3)}`;
@@ -413,9 +413,7 @@
       if (fit) fitVisible(visiblePoints);
     };
 
-    controls.forEach(button => {
-      button.addEventListener('click', () => setView(button.dataset.speakingMapView || 'all'));
-    });
+    window.florenceSpeakingMapSetView = setView;
 
     window.florenceSpeakingMapFocus = (lat, lng) => {
       const y = Number(lat), x = Number(lng);
@@ -429,6 +427,63 @@
 
     setView(activeView);
     window.setTimeout(() => speakingMap?.invalidateSize(), 180);
+  }
+
+  // PERF:LAZY-SPEAKING-MAP
+  function prepareSpeakingMap(mapEl, render) {
+    if (!mapEl) return () => Promise.resolve(false);
+    let pending = null;
+    let ready = false;
+    const placeholder = document.createElement('div');
+    placeholder.className = 'map-load-state';
+    const message = document.createElement('p');
+    message.textContent = 'Interactive speaking map';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'Load map';
+    placeholder.append(message, button);
+    mapEl.replaceChildren(placeholder);
+    const ensure = () => {
+      if (ready) return Promise.resolve(true);
+      if (pending) return pending;
+      button.disabled = true;
+      button.textContent = 'Loading map…';
+      mapEl.setAttribute('aria-busy', 'true');
+      pending = (async () => {
+        try {
+          await render();
+          ready = true;
+          return true;
+        } catch (error) {
+          console.warn('Speaking map unavailable; appearances remain readable.', error);
+          if (speakingMap) { speakingMap.remove(); speakingMap = null; }
+          speakingMarkerLayer = null;
+          window.florenceSpeakingMapFocus = null;
+          window.florenceSpeakingMapSetView = null;
+          mapEl.replaceChildren(placeholder);
+          message.textContent = 'Map unavailable. Listed appearances are still available.';
+          button.textContent = 'Retry map';
+          button.disabled = false;
+          return false;
+        } finally {
+          mapEl.setAttribute('aria-busy', 'false');
+          pending = null;
+        }
+      })();
+      return pending;
+    };
+    button.addEventListener('click', ensure);
+    document.querySelectorAll('[data-speaking-map-view]').forEach(control => {
+      control.addEventListener('click', async () => {
+        if (await ensure()) window.florenceSpeakingMapSetView?.(control.dataset.speakingMapView || 'all');
+      });
+    });
+    const perf = window.florencePerformance;
+    if (!perf?.constrainedNetwork) {
+      if (perf?.whenNear) perf.whenNear(mapEl, ensure);
+      else ensure();
+    }
+    return ensure;
   }
 
   async function renderHomepageEvents() {
@@ -530,10 +585,10 @@
           .join('');
       }
 
-      await renderSpeakingMap(data, upcoming);
+      const ensureMap = prepareSpeakingMap(mapEl, () => renderSpeakingMap(data, upcoming));
       eventsEl?.querySelectorAll('.event-location-focus').forEach(button => {
-        button.addEventListener('click', () => {
-          window.florenceSpeakingMapFocus?.(button.dataset.mapLat, button.dataset.mapLng);
+        button.addEventListener('click', async () => {
+          if (await ensureMap()) window.florenceSpeakingMapFocus?.(button.dataset.mapLat, button.dataset.mapLng);
         });
       });
     } catch (err) {
@@ -573,6 +628,7 @@
     const items = Array.from(list.querySelectorAll('.pub-item'));
     const filterEls = Array.from(filters?.querySelectorAll('[data-topic]') || []);
     const availableTopics = new Set(filterEls.map(el => el.dataset.topic));
+    const searchText = new Map(items.map(item => [item, item.textContent.toLowerCase()]));
 
     function currentTopic() {
       const requested = new URLSearchParams(location.search).get('topic') || 'all';
@@ -588,7 +644,7 @@
       items.forEach(item => {
         const tags = (item.dataset.tags || '').split(',').map(x => x.trim()).filter(Boolean);
         const topicOK = activeTopic === 'all' || tags.includes(activeTopic);
-        const textOK = !q || item.textContent.toLowerCase().includes(q);
+        const textOK = !q || searchText.get(item).includes(q);
         const visible = topicOK && textOK;
 
         item.hidden = !visible;
@@ -620,7 +676,11 @@
       list.scrollIntoView({block: 'start', behavior: 'smooth'});
     });
 
-    search?.addEventListener('input', render);
+    let searchFrame = 0;
+    search?.addEventListener('input', () => {
+      if (searchFrame) cancelAnimationFrame(searchFrame);
+      searchFrame = requestAnimationFrame(() => { searchFrame = 0; render(); });
+    });
     window.addEventListener('popstate', () => {
       activeTopic = currentTopic();
       render();

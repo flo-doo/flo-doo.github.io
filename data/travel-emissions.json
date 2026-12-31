@@ -7,7 +7,7 @@
   "knownCabinOverrides": {
     "SYD": "BUSINESS"
   },
-  "coverageNote": "Documented talk-related trips only. Earlier aggregate talk-location counts are not converted into trips until itinerary-level travel is backfilled.",
+  "coverageNote": "Estimated flight footprint for mapped CV speaking appearances from July 2022 onward, plus existing documented website trips. Multiple sessions at one meeting share one estimated trip. Virtual/local appearances and unresolved entries are excluded, not assigned zero emissions. See data/cv-travel-audit.json; this is not a complete career travel inventory.",
   "trips": [
     {
       "id": "sydney-speaking",
@@ -16,7 +16,12 @@
       "destination": "SYD",
       "cabin": "BUSINESS",
       "included": true,
-      "assumption": "Exact date and connection airports are not stored; estimate uses IAD-SYD great-circle distance with the published distance uplift."
+      "assumption": "CV dates the Sydney RANZCR invited talk to July 24, 2026. Existing user-confirmed business-class exception retained; routing and connections remain approximate.",
+      "date": "2026-07-24",
+      "cvReferences": [
+        "International 16"
+      ],
+      "evidenceStatus": "estimated-itinerary"
     },
     {
       "id": "miccai-2026-strasbourg",
@@ -25,7 +30,13 @@
       "status": "past",
       "destination": "SXB",
       "included": true,
-      "assumption": "Temporarily represented as a separate IAD-SXB round trip; consolidate with Crete if these appearances were one multi-city itinerary."
+      "assumption": "Temporarily represented as a separate IAD-SXB round trip; consolidate with Crete if these appearances were one multi-city itinerary.",
+      "cvReferences": [
+        "International 17",
+        "International 18"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2026-10-01"
     },
     {
       "id": "eusomii-2026-crete",
@@ -34,7 +45,11 @@
       "status": "past",
       "destination": "HER",
       "included": true,
-      "assumption": "Crete is represented by Heraklion (HER); consolidate with Strasbourg if these appearances were one multi-city itinerary."
+      "assumption": "Crete is represented by Heraklion (HER); consolidate with Strasbourg if these appearances were one multi-city itinerary.",
+      "cvReferences": [
+        "International 19"
+      ],
+      "evidenceStatus": "estimated-itinerary"
     },
     {
       "id": "xr-iab-2026",
@@ -51,7 +66,14 @@
       "date": "2026-11-06",
       "status": "upcoming",
       "destination": "BTV",
-      "included": true
+      "included": true,
+      "cvReferences": [
+        "National 87",
+        "National 88",
+        "National 89"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
     },
     {
       "id": "rsna-2026",
@@ -60,7 +82,14 @@
       "status": "upcoming",
       "destination": "ORD",
       "included": true,
-      "note": "Two listed talks are treated as one Chicago trip."
+      "note": "Two listed talks are treated as one Chicago trip.",
+      "cvReferences": [
+        "National 90",
+        "National 91"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2026-12-03"
     },
     {
       "id": "hopkins-2027",
@@ -77,7 +106,12 @@
       "date": "2027-03-01",
       "status": "upcoming",
       "destination": "SAN",
-      "included": true
+      "included": true,
+      "cvReferences": [
+        "National 96"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
     },
     {
       "id": "aar-2027",
@@ -86,7 +120,17 @@
       "status": "upcoming",
       "destination": "SLC",
       "included": true,
-      "note": "All listed AAR sessions and the poster are treated as one Salt Lake City trip."
+      "note": "All listed AAR sessions and the poster are treated as one Salt Lake City trip.",
+      "cvReferences": [
+        "National 97",
+        "National 98",
+        "National 99",
+        "National 100",
+        "National 101"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2027-04-16"
     },
     {
       "id": "brown-2027",
@@ -94,7 +138,475 @@
       "date": "2027-05-12",
       "status": "upcoming",
       "destination": "PVD",
-      "included": true
+      "included": true,
+      "cvReferences": [
+        "National 102"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-rsna-2022",
+      "label": "RSNA Annual Meeting 2022",
+      "date": "2022-11-29",
+      "destination": "ORD",
+      "included": true,
+      "cvReferences": [
+        "National 6",
+        "National 7",
+        "National 8"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2022-11-30"
+    },
+    {
+      "id": "cv-penn-2023",
+      "label": "University of Pennsylvania informatics lecture",
+      "date": "2023-03-15",
+      "destination": "PHL",
+      "included": true,
+      "cvReferences": [
+        "National 9"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-aur-2023",
+      "label": "AUR Annual Meeting 2023",
+      "date": "2023-04-26",
+      "destination": "AUS",
+      "included": true,
+      "cvReferences": [
+        "National 11"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-aire-2023-may",
+      "label": "AIRE Birmingham - May 2023",
+      "date": "2023-05-12",
+      "destination": "BHM",
+      "included": true,
+      "cvReferences": [
+        "National 12"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-accra-2023",
+      "label": "CRDF Global / Ghana Ministry of Health",
+      "date": "2023-07-20",
+      "destination": "ACC",
+      "included": true,
+      "cvReferences": [
+        "International 2"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-aire-2023-oct",
+      "label": "AIRE Birmingham - October 2023",
+      "date": "2023-10-05",
+      "destination": "BHM",
+      "included": true,
+      "cvReferences": [
+        "National 16"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-acr-qsi-2023",
+      "label": "ACR QSI Conference 2023",
+      "date": "2023-10-24",
+      "destination": "SAN",
+      "included": true,
+      "cvReferences": [
+        "National 17",
+        "National 18"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Nashville appearance on October 26 was virtual, as confirmed by the user; no second flight is added.",
+      "endDate": "2023-10-26"
+    },
+    {
+      "id": "cv-lindenhaus-miami-2023",
+      "label": "Lindenhaus Miami 2023",
+      "date": "2023-11-18",
+      "destination": "MIA",
+      "included": true,
+      "cvReferences": [
+        "National 20",
+        "National 21"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-rsna-2023",
+      "label": "RSNA Annual Meeting 2023",
+      "date": "2023-11-29",
+      "destination": "ORD",
+      "included": true,
+      "cvReferences": [
+        "National 22"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-cerraf-2024",
+      "label": "AAR CERRAF Winter Retreat 2024",
+      "date": "2024-02-07",
+      "destination": "SAN",
+      "included": true,
+      "cvReferences": [
+        "National 25"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-aur-2024",
+      "label": "AUR Annual Meeting 2024",
+      "date": "2024-04-03",
+      "destination": "BOS",
+      "included": true,
+      "cvReferences": [
+        "National 28",
+        "National 29"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2024-04-04"
+    },
+    {
+      "id": "cv-snmmi-2024",
+      "label": "SNMMI Toronto 2024",
+      "date": "2024-06-10",
+      "destination": "YYZ",
+      "included": true,
+      "cvReferences": [
+        "International 3"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-michigan-2024",
+      "label": "OUWB and University of Michigan visits 2024",
+      "date": "2024-09-12",
+      "destination": "DTW",
+      "included": true,
+      "cvReferences": [
+        "National 36",
+        "National 37",
+        "National 38"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Royal Oak and Ann Arbor on consecutive days share one Detroit-area trip.",
+      "endDate": "2024-09-13"
+    },
+    {
+      "id": "cv-aamc-2024",
+      "label": "AAMC Learn Serve Lead 2024",
+      "date": "2024-11-09",
+      "destination": "ATL",
+      "included": true,
+      "cvReferences": [
+        "National 44"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-rsna-2024",
+      "label": "RSNA Annual Meeting 2024",
+      "date": "2024-12-02",
+      "destination": "ORD",
+      "included": true,
+      "cvReferences": [
+        "National 45",
+        "National 46"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2024-12-05"
+    },
+    {
+      "id": "cv-cerraf-2025",
+      "label": "AAR CERRAF Winter Retreat 2025",
+      "date": "2025-02-03",
+      "destination": "SAN",
+      "included": true,
+      "cvReferences": [
+        "National 49"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2025-02-05"
+    },
+    {
+      "id": "cv-ecr-2025",
+      "label": "European Congress of Radiology 2025",
+      "date": "2025-02-26",
+      "destination": "VIE",
+      "included": true,
+      "cvReferences": [
+        "International 6",
+        "International 7"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-aar-2025",
+      "label": "AAR Annual Meeting 2025",
+      "date": "2025-03-11",
+      "destination": "LAX",
+      "included": true,
+      "cvReferences": [
+        "National 50",
+        "National 51",
+        "National 52"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2025-03-14"
+    },
+    {
+      "id": "cv-siim-2025",
+      "label": "SIIM Annual Conference 2025",
+      "date": "2025-05-21",
+      "destination": "PDX",
+      "included": true,
+      "cvReferences": [
+        "National 56"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-scct-2025",
+      "label": "SCCT Annual Scientific Meeting 2025",
+      "date": "2025-07-18",
+      "destination": "YUL",
+      "included": true,
+      "cvReferences": [
+        "International 10"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-msu-2025",
+      "label": "Michigan State University visiting professor lectures",
+      "date": "2025-08-19",
+      "destination": "DTW",
+      "included": true,
+      "cvReferences": [
+        "National 59",
+        "National 60"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Detroit is used as an airport proxy for East Lansing; ground transfer excluded."
+    },
+    {
+      "id": "cv-acr-qsi-2025",
+      "label": "ACR QSI Conference 2025",
+      "date": "2025-09-11",
+      "destination": "SAN",
+      "included": true,
+      "cvReferences": [
+        "National 61"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-miccai-daejeon-2025",
+      "label": "MICCAI Daejeon 2025",
+      "date": "2025-09-23",
+      "destination": "ICN",
+      "included": true,
+      "cvReferences": [
+        "International 11"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Incheon is a gateway proxy for Daejeon; ground transfer is excluded."
+    },
+    {
+      "id": "cv-aire-sabi-2025",
+      "label": "AIRE and SABI Nashville 2025",
+      "date": "2025-10-11",
+      "destination": "BNA",
+      "included": true,
+      "cvReferences": [
+        "National 62",
+        "National 63"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2025-10-14"
+    },
+    {
+      "id": "cv-rsna-2025",
+      "label": "RSNA Annual Meeting 2025",
+      "date": "2025-11-30",
+      "destination": "ORD",
+      "included": true,
+      "cvReferences": [
+        "National 64",
+        "National 65",
+        "National 66",
+        "National 67",
+        "National 68",
+        "National 69",
+        "National 70"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2025-12-04"
+    },
+    {
+      "id": "cv-cerraf-2026",
+      "label": "AAR CERRAF Winter Retreat 2026",
+      "date": "2026-02-02",
+      "destination": "SAN",
+      "included": true,
+      "cvReferences": [
+        "National 71"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2026-02-03"
+    },
+    {
+      "id": "cv-columbia-2026-feb",
+      "label": "Columbia University appearances - February 2026",
+      "date": "2026-02-06",
+      "destination": "LGA",
+      "included": true,
+      "cvReferences": [
+        "National 72",
+        "National 73"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Two Columbia appearances four days apart share one estimated New York trip; rail is a possible alternative mode and is not confirmed.",
+      "endDate": "2026-02-09"
+    },
+    {
+      "id": "cv-ecr-2026",
+      "label": "European Congress of Radiology 2026",
+      "date": "2026-03-05",
+      "destination": "VIE",
+      "included": true,
+      "cvReferences": [
+        "International 13",
+        "International 14"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2026-03-07"
+    },
+    {
+      "id": "cv-aar-2026",
+      "label": "AAR Annual Meeting 2026",
+      "date": "2026-03-18",
+      "destination": "PIT",
+      "included": true,
+      "cvReferences": [
+        "National 76",
+        "National 77",
+        "National 78"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included.",
+      "endDate": "2026-03-19"
+    },
+    {
+      "id": "cv-arrs-2026",
+      "label": "ARRS Categorical Course 2026",
+      "date": "2026-04-13",
+      "destination": "PIT",
+      "included": true,
+      "cvReferences": [
+        "National 79"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-uab-2026",
+      "label": "UAB Grand Rounds 2026",
+      "date": "2026-06-01",
+      "destination": "BHM",
+      "included": true,
+      "cvReferences": [
+        "National 84"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "cv-chase-2026",
+      "label": "IEEE/ACM CHASE 2026",
+      "date": "2026-08-04",
+      "destination": "PIT",
+      "included": true,
+      "cvReferences": [
+        "National 85"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "stanford-2027",
+      "label": "Stanford University invited radiology lecture",
+      "date": "2027-01-13",
+      "destination": "SFO",
+      "included": true,
+      "cvReferences": [
+        "National 93"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included."
+    },
+    {
+      "id": "ht-medica-2027-madrid",
+      "label": "HT Medica Advanced Abdominal Imaging Course - Madrid",
+      "date": "2027-01-29",
+      "destination": "MAD",
+      "included": true,
+      "cvReferences": [
+        "International 21",
+        "International 22"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. CV specifies Spain; Madrid was confirmed in the earlier website discussion."
     }
-  ]
+  ],
+  "originPeriods": [
+    {
+      "start": "2022-07-01",
+      "end": "2023-06-30",
+      "origin": "SFO"
+    },
+    {
+      "start": "2023-07-01",
+      "end": "2023-12-31",
+      "origin": "BWI"
+    },
+    {
+      "start": "2024-01-01",
+      "origin": "IAD"
+    }
+  ],
+  "originPolicyNote": "Estimated home airports authorized by the user: SFO for AY 2022-2023, BWI July-December 2023, IAD from January 2024. Academic-year boundaries use July 1-June 30. Explicit origins/segments/cabins take priority; flight routes and attendance are not verified by this estimate.",
+  "cvBackfillSource": "data/cv-travel-audit.json"
 }

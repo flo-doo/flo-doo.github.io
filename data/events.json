@@ -571,7 +571,7 @@
       "lat": 36.1627,
       "lng": -86.7816,
       "scope": "national",
-      "talkCount": 3
+      "talkCount": 2
     },
     {
       "label": "Miami, FL",
@@ -662,7 +662,7 @@
       "lat": 40.7128,
       "lng": -74.006,
       "scope": "national",
-      "talkCount": 3
+      "talkCount": 2
     },
     {
       "label": "Pittsburgh, PA",
@@ -743,5 +743,23 @@
     }
   ],
   "speakingLocationsAsOf": "2026-12-04",
-  "talksCvSnapshot": "2026-12-04"
+  "talksCvSnapshot": "2026-12-04",
+  "virtualAppearanceCorrections": [
+    {
+      "date": "2023-10-26",
+      "host": "Vanderbilt University",
+      "cvReference": "National 19",
+      "delivery": "virtual",
+      "source": "User clarification, December 31, 2026",
+      "physicalMapCountCorrected": true
+    },
+    {
+      "date": "2026-04-27",
+      "host": "Columbia University",
+      "cvReference": "National 80",
+      "delivery": "virtual",
+      "source": "User clarification, December 31, 2026",
+      "physicalMapCountCorrected": true
+    }
+  ]
 }

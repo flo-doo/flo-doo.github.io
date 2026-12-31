@@ -8,21 +8,20 @@
   const artPicture = stage.querySelector('.hero-stage-background picture');
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (reduceMotion.matches) {
-    canvas.hidden = true;
-    return;
-  }
 
   const ctx = canvas.getContext('2d', { alpha: true });
   if (!ctx) return;
 
+  const lite = !!window.florencePerformance?.lite;
+  let frameId = 0;
+  let resizeId = 0;
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   const state = {
     width: 1,
     height: 1,
     dpr: 1,
     visible: true,
-    running: true,
+    running: !reduceMotion.matches,
     lastPaint: performance.now(),
     artRect: null,
     paths: null,
@@ -440,17 +439,34 @@
   }
 
   function particleTarget() {
-    if (state.width < 560) return 36;
-    if (state.width < 900) return 62;
-    return 104;
+    if (state.width < 560) return lite ? 12 : 18;
+    if (state.width < 900) return lite ? 20 : 30;
+    return lite ? 28 : 56;
   }
 
-  function targetFps() {
-    if (state.width < 560) return 30;
-    if (state.width < 900) return 34;
-    const lowPower = (navigator.deviceMemory && navigator.deviceMemory <= 4)
-      || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
-    return lowPower ? 32 : 40;
+  function targetFps() { return lite ? 18 : (state.width < 900 ? 24 : 30); }
+
+  function shouldAnimate() {
+    return state.running && state.visible && !document.hidden;
+  }
+
+  function scheduleFrame() {
+    if (!frameId && shouldAnimate()) frameId = requestAnimationFrame(frame);
+  }
+
+  function syncPlayback() {
+    if (!shouldAnimate()) {
+      if (frameId) cancelAnimationFrame(frameId);
+      frameId = 0;
+      return;
+    }
+    state.lastPaint = performance.now();
+    scheduleFrame();
+  }
+
+  function queueResize() {
+    if (resizeId) return;
+    resizeId = requestAnimationFrame(() => { resizeId = 0; resize(); });
   }
 
   function seed() {
@@ -463,7 +479,10 @@
     const rect = stage.getBoundingClientRect();
     state.width = Math.max(1, rect.width);
     state.height = Math.max(1, rect.height);
-    state.dpr = clamp(window.devicePixelRatio || 1, 1, 2);
+    // Cap both density and total pixel area; tall/narrow layouts stay affordable.
+    const pixelBudget = lite ? 900000 : 1800000;
+    state.dpr = Math.max(0.5, Math.min(window.devicePixelRatio || 1, lite ? 1.25 : 1.5,
+      Math.sqrt(pixelBudget / (state.width * state.height))));
     canvas.width = Math.round(state.width * state.dpr);
     canvas.height = Math.round(state.height * state.dpr);
     canvas.style.width = `${state.width}px`;
@@ -477,21 +496,13 @@
   }
 
   function frame(now) {
-    if (!state.running) return;
+    frameId = 0;
+    if (!shouldAnimate()) return;
 
-    if (!state.visible || document.hidden) {
-      state.lastPaint = now;
-      requestAnimationFrame(frame);
-      return;
-    }
-
-    // Slow atmospheric motion does not benefit perceptibly from a forced 60 fps.
-    // Throttling the canvas to 30-40 fps reduces CPU/GPU work substantially while
-    // requestAnimationFrame still keeps it synchronized with the browser.
     const minInterval = 1000 / targetFps();
     const elapsed = now - state.lastPaint;
     if (elapsed < minInterval) {
-      requestAnimationFrame(frame);
+      scheduleFrame();
       return;
     }
     const dt = Math.min(0.06, Math.max(0.001, elapsed / 1000));
@@ -510,7 +521,7 @@
       pulse.draw();
     }
     ctx.globalCompositeOperation = 'source-over';
-    requestAnimationFrame(frame);
+    scheduleFrame();
   }
 
   if (finePointer) {
@@ -530,25 +541,42 @@
     }, { once: true });
   }
 
-  const observer = new IntersectionObserver((entries) => {
-    state.visible = entries[0] ? entries[0].isIntersecting : true;
-  }, { rootMargin: '120px 0px' });
-  observer.observe(stage);
-
-  if ('ResizeObserver' in window) {
-    new ResizeObserver(resize).observe(stage);
-  } else {
-    window.addEventListener('resize', resize, { passive: true });
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      state.visible = entries.some(entry => entry.isIntersecting);
+      syncPlayback();
+    }, {rootMargin: '0px'});
+    observer.observe(stage);
   }
 
-  reduceMotion.addEventListener?.('change', (event) => {
-    if (event.matches) {
-      state.running = false;
-      canvas.hidden = true;
-      ctx.clearRect(0, 0, state.width, state.height);
-    }
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(queueResize).observe(stage);
+  } else {
+    window.addEventListener('resize', queueResize, {passive: true});
+  }
+  document.addEventListener('visibilitychange', syncPlayback);
+  window.addEventListener('pagehide', () => {
+    state.visible = false;
+    syncPlayback();
+    if (resizeId) cancelAnimationFrame(resizeId);
+    resizeId = 0;
+  });
+  window.addEventListener('pageshow', () => {
+    const rect = stage.getBoundingClientRect();
+    state.visible = rect.bottom > 0 && rect.top < window.innerHeight;
+    syncPlayback();
   });
 
+  const syncMotionPreference = () => {
+    state.running = !reduceMotion.matches;
+    canvas.hidden = reduceMotion.matches;
+    if (reduceMotion.matches) ctx.clearRect(0, 0, state.width, state.height);
+    syncPlayback();
+  };
+  if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', syncMotionPreference);
+  else reduceMotion.addListener?.(syncMotionPreference);
+  canvas.hidden = reduceMotion.matches;
+
   resize();
-  requestAnimationFrame(frame);
+  scheduleFrame();
 })();

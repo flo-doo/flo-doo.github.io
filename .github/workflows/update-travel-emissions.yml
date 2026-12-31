@@ -11,6 +11,10 @@ on:
       - "data/travel-emissions.json"
       - "data/flight-emission-factors-2026.json"
       - "scripts/update_travel_emissions.py"
+      - "data/cv-travel-backfill.json"
+      - "data/cv-travel-audit.json"
+      - "scripts/backfill_cv_travel.py"
+      - "scripts/travel_origins.py"
       - ".github/workflows/update-travel-emissions.yml"
 
 permissions:

@@ -1,23 +1,27 @@
 {
   "status": "ready",
-  "generatedAt": "2026-12-31T17:41:37+00:00",
+  "generatedAt": "2026-12-31T18:08:24+00:00",
   "factorYear": 2026,
   "summary": {
-    "pastKgCo2e": 14549.8,
-    "upcomingKgCo2e": 1794.2,
-    "pastTreeSeedlings10yr": 242.5,
-    "upcomingTreeSeedlings10yr": 29.9,
-    "estimatedTrips": 8,
+    "pastKgCo2e": 35123.0,
+    "upcomingKgCo2e": 4127.6,
+    "pastTreeSeedlings10yr": 585.4,
+    "upcomingTreeSeedlings10yr": 68.8,
+    "estimatedTrips": 42,
     "unestimatedTrips": 0
   },
   "trips": [
     {
       "id": "sydney-speaking",
       "label": "Sydney, Australia - invited talk",
-      "date": null,
+      "date": "2026-07-24",
       "status": "past",
       "included": true,
       "mode": "flight",
+      "cvReferences": [
+        "International 16"
+      ],
+      "evidenceStatus": "estimated-itinerary",
       "kgCo2e": 10608.8,
       "segments": [
         {
@@ -39,7 +43,7 @@
           "kgCo2e": 5304.4
         }
       ],
-      "assumption": "Exact date and connection airports are not stored; estimate uses IAD-SYD great-circle distance with the published distance uplift."
+      "assumption": "CV dates the Sydney RANZCR invited talk to July 24, 2026. Existing user-confirmed business-class exception retained; routing and connections remain approximate. Estimated home airport from user-supplied career period: IAD."
     },
     {
       "id": "miccai-2026-strasbourg",
@@ -48,6 +52,12 @@
       "status": "past",
       "included": true,
       "mode": "flight",
+      "cvReferences": [
+        "International 17",
+        "International 18"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2026-10-01",
       "kgCo2e": 1529.2,
       "segments": [
         {
@@ -69,7 +79,7 @@
           "kgCo2e": 764.6
         }
       ],
-      "assumption": "Temporarily represented as a separate IAD-SXB round trip; consolidate with Crete if these appearances were one multi-city itinerary."
+      "assumption": "Temporarily represented as a separate IAD-SXB round trip; consolidate with Crete if these appearances were one multi-city itinerary. Estimated home airport from user-supplied career period: IAD."
     },
     {
       "id": "eusomii-2026-crete",
@@ -78,6 +88,10 @@
       "status": "past",
       "included": true,
       "mode": "flight",
+      "cvReferences": [
+        "International 19"
+      ],
+      "evidenceStatus": "estimated-itinerary",
       "kgCo2e": 1996.4,
       "segments": [
         {
@@ -99,7 +113,7 @@
           "kgCo2e": 998.2
         }
       ],
-      "assumption": "Crete is represented by Heraklion (HER); consolidate with Strasbourg if these appearances were one multi-city itinerary."
+      "assumption": "Crete is represented by Heraklion (HER); consolidate with Strasbourg if these appearances were one multi-city itinerary. Estimated home airport from user-supplied career period: IAD."
     },
     {
       "id": "xr-iab-2026",
@@ -118,6 +132,12 @@
       "status": "past",
       "included": true,
       "mode": "flight",
+      "cvReferences": [
+        "National 87",
+        "National 88",
+        "National 89"
+      ],
+      "evidenceStatus": "estimated-itinerary",
       "kgCo2e": 178.2,
       "segments": [
         {
@@ -138,7 +158,8 @@
           "adjustedKm": 766.6,
           "kgCo2e": 89.1
         }
-      ]
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
     },
     {
       "id": "rsna-2026",
@@ -147,6 +168,12 @@
       "status": "past",
       "included": true,
       "mode": "flight",
+      "cvReferences": [
+        "National 90",
+        "National 91"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2026-12-03",
       "kgCo2e": 237.2,
       "segments": [
         {
@@ -168,6 +195,7 @@
           "kgCo2e": 118.6
         }
       ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD.",
       "note": "Two listed talks are treated as one Chicago trip."
     },
     {
@@ -187,6 +215,10 @@
       "status": "upcoming",
       "included": true,
       "mode": "flight",
+      "cvReferences": [
+        "National 96"
+      ],
+      "evidenceStatus": "estimated-itinerary",
       "kgCo2e": 908.2,
       "segments": [
         {
@@ -207,7 +239,8 @@
           "adjustedKm": 3908.0,
           "kgCo2e": 454.1
         }
-      ]
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
     },
     {
       "id": "aar-2027",
@@ -216,6 +249,15 @@
       "status": "upcoming",
       "included": true,
       "mode": "flight",
+      "cvReferences": [
+        "National 97",
+        "National 98",
+        "National 99",
+        "National 100",
+        "National 101"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2027-04-16",
       "kgCo2e": 736.4,
       "segments": [
         {
@@ -237,6 +279,7 @@
           "kgCo2e": 368.2
         }
       ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD.",
       "note": "All listed AAR sessions and the poster are treated as one Salt Lake City trip."
     },
     {
@@ -246,6 +289,10 @@
       "status": "upcoming",
       "included": true,
       "mode": "flight",
+      "cvReferences": [
+        "National 102"
+      ],
+      "evidenceStatus": "estimated-itinerary",
       "kgCo2e": 149.6,
       "segments": [
         {
@@ -266,10 +313,1204 @@
           "adjustedKm": 644.1,
           "kgCo2e": 74.8
         }
-      ]
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-rsna-2022",
+      "label": "RSNA Annual Meeting 2022",
+      "date": "2022-11-29",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 6",
+        "National 7",
+        "National 8"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2022-11-30",
+      "kgCo2e": 744.0,
+      "segments": [
+        {
+          "origin": "SFO",
+          "destination": "ORD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 2964.0,
+          "adjustedKm": 3201.1,
+          "kgCo2e": 372.0
+        },
+        {
+          "origin": "ORD",
+          "destination": "SFO",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 2964.0,
+          "adjustedKm": 3201.1,
+          "kgCo2e": 372.0
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: SFO."
+    },
+    {
+      "id": "cv-penn-2023",
+      "label": "University of Pennsylvania informatics lecture",
+      "date": "2023-03-15",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 9"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 943.8,
+      "segments": [
+        {
+          "origin": "SFO",
+          "destination": "PHL",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 4047.8,
+          "adjustedKm": 4371.6,
+          "kgCo2e": 471.9
+        },
+        {
+          "origin": "PHL",
+          "destination": "SFO",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 4047.8,
+          "adjustedKm": 4371.6,
+          "kgCo2e": 471.9
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: SFO."
+    },
+    {
+      "id": "cv-aur-2023",
+      "label": "AUR Annual Meeting 2023",
+      "date": "2023-04-26",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 11"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 606.6,
+      "segments": [
+        {
+          "origin": "SFO",
+          "destination": "AUS",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 2416.6,
+          "adjustedKm": 2609.9,
+          "kgCo2e": 303.3
+        },
+        {
+          "origin": "AUS",
+          "destination": "SFO",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 2416.6,
+          "adjustedKm": 2609.9,
+          "kgCo2e": 303.3
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: SFO."
+    },
+    {
+      "id": "cv-aire-2023-may",
+      "label": "AIRE Birmingham - May 2023",
+      "date": "2023-05-12",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 12"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 811.6,
+      "segments": [
+        {
+          "origin": "SFO",
+          "destination": "BHM",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3233.2,
+          "adjustedKm": 3491.9,
+          "kgCo2e": 405.8
+        },
+        {
+          "origin": "BHM",
+          "destination": "SFO",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3233.2,
+          "adjustedKm": 3491.9,
+          "kgCo2e": 405.8
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: SFO."
+    },
+    {
+      "id": "cv-accra-2023",
+      "label": "CRDF Global / Ghana Ministry of Health",
+      "date": "2023-07-20",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "International 2"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 1970.6,
+      "segments": [
+        {
+          "origin": "BWI",
+          "destination": "ACC",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 8451.7,
+          "adjustedKm": 9127.9,
+          "kgCo2e": 985.3
+        },
+        {
+          "origin": "ACC",
+          "destination": "BWI",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 8451.7,
+          "adjustedKm": 9127.9,
+          "kgCo2e": 985.3
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: BWI."
+    },
+    {
+      "id": "cv-aire-2023-oct",
+      "label": "AIRE Birmingham - October 2023",
+      "date": "2023-10-05",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 16"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 275.2,
+      "segments": [
+        {
+          "origin": "BWI",
+          "destination": "BHM",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 1096.5,
+          "adjustedKm": 1184.3,
+          "kgCo2e": 137.6
+        },
+        {
+          "origin": "BHM",
+          "destination": "BWI",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 1096.5,
+          "adjustedKm": 1184.3,
+          "kgCo2e": 137.6
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: BWI."
+    },
+    {
+      "id": "cv-acr-qsi-2023",
+      "label": "ACR QSI Conference 2023",
+      "date": "2023-10-24",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 17",
+        "National 18"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2023-10-26",
+      "kgCo2e": 925.2,
+      "segments": [
+        {
+          "origin": "BWI",
+          "destination": "SAN",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3685.9,
+          "adjustedKm": 3980.8,
+          "kgCo2e": 462.6
+        },
+        {
+          "origin": "SAN",
+          "destination": "BWI",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3685.9,
+          "adjustedKm": 3980.8,
+          "kgCo2e": 462.6
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Nashville appearance on October 26 was virtual, as confirmed by the user; no second flight is added. Estimated home airport from user-supplied career period: BWI."
+    },
+    {
+      "id": "cv-lindenhaus-miami-2023",
+      "label": "Lindenhaus Miami 2023",
+      "date": "2023-11-18",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 20",
+        "National 21"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 383.0,
+      "segments": [
+        {
+          "origin": "BWI",
+          "destination": "MIA",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 1525.6,
+          "adjustedKm": 1647.6,
+          "kgCo2e": 191.5
+        },
+        {
+          "origin": "MIA",
+          "destination": "BWI",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 1525.6,
+          "adjustedKm": 1647.6,
+          "kgCo2e": 191.5
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: BWI."
+    },
+    {
+      "id": "cv-rsna-2023",
+      "label": "RSNA Annual Meeting 2023",
+      "date": "2023-11-29",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 22"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 250.6,
+      "segments": [
+        {
+          "origin": "BWI",
+          "destination": "ORD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 998.0,
+          "adjustedKm": 1077.9,
+          "kgCo2e": 125.3
+        },
+        {
+          "origin": "ORD",
+          "destination": "BWI",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 998.0,
+          "adjustedKm": 1077.9,
+          "kgCo2e": 125.3
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: BWI."
+    },
+    {
+      "id": "cv-cerraf-2024",
+      "label": "AAR CERRAF Winter Retreat 2024",
+      "date": "2024-02-07",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 25"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 908.2,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "SAN",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3618.5,
+          "adjustedKm": 3908.0,
+          "kgCo2e": 454.1
+        },
+        {
+          "origin": "SAN",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3618.5,
+          "adjustedKm": 3908.0,
+          "kgCo2e": 454.1
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-aur-2024",
+      "label": "AUR Annual Meeting 2024",
+      "date": "2024-04-03",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 28",
+        "National 29"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2024-04-04",
+      "kgCo2e": 166.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "BOS",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 662.8,
+          "adjustedKm": 715.8,
+          "kgCo2e": 83.2
+        },
+        {
+          "origin": "BOS",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 662.8,
+          "adjustedKm": 715.8,
+          "kgCo2e": 83.2
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-snmmi-2024",
+      "label": "SNMMI Toronto 2024",
+      "date": "2024-06-10",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "International 3"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 139.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "YYZ",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 555.6,
+          "adjustedKm": 600.1,
+          "kgCo2e": 69.7
+        },
+        {
+          "origin": "YYZ",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 555.6,
+          "adjustedKm": 600.1,
+          "kgCo2e": 69.7
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-michigan-2024",
+      "label": "OUWB and University of Michigan visits 2024",
+      "date": "2024-09-12",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 36",
+        "National 37",
+        "National 38"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2024-09-13",
+      "kgCo2e": 154.6,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "DTW",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 616.0,
+          "adjustedKm": 665.3,
+          "kgCo2e": 77.3
+        },
+        {
+          "origin": "DTW",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 616.0,
+          "adjustedKm": 665.3,
+          "kgCo2e": 77.3
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Royal Oak and Ann Arbor on consecutive days share one Detroit-area trip. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-aamc-2024",
+      "label": "AAMC Learn Serve Lead 2024",
+      "date": "2024-11-09",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 44"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 215.6,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "ATL",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 859.3,
+          "adjustedKm": 928.0,
+          "kgCo2e": 107.8
+        },
+        {
+          "origin": "ATL",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 859.3,
+          "adjustedKm": 928.0,
+          "kgCo2e": 107.8
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-rsna-2024",
+      "label": "RSNA Annual Meeting 2024",
+      "date": "2024-12-02",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 45",
+        "National 46"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2024-12-05",
+      "kgCo2e": 237.2,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "ORD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 945.0,
+          "adjustedKm": 1020.6,
+          "kgCo2e": 118.6
+        },
+        {
+          "origin": "ORD",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 945.0,
+          "adjustedKm": 1020.6,
+          "kgCo2e": 118.6
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-cerraf-2025",
+      "label": "AAR CERRAF Winter Retreat 2025",
+      "date": "2025-02-03",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 49"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2025-02-05",
+      "kgCo2e": 908.2,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "SAN",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3618.5,
+          "adjustedKm": 3908.0,
+          "kgCo2e": 454.1
+        },
+        {
+          "origin": "SAN",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3618.5,
+          "adjustedKm": 3908.0,
+          "kgCo2e": 454.1
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-ecr-2025",
+      "label": "European Congress of Radiology 2025",
+      "date": "2025-02-26",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "International 6",
+        "International 7"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 1670.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "VIE",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 7164.7,
+          "adjustedKm": 7737.9,
+          "kgCo2e": 835.2
+        },
+        {
+          "origin": "VIE",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 7164.7,
+          "adjustedKm": 7737.9,
+          "kgCo2e": 835.2
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-aar-2025",
+      "label": "AAR Annual Meeting 2025",
+      "date": "2025-03-11",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 50",
+        "National 51",
+        "National 52"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2025-03-14",
+      "kgCo2e": 922.2,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "LAX",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3674.0,
+          "adjustedKm": 3967.9,
+          "kgCo2e": 461.1
+        },
+        {
+          "origin": "LAX",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3674.0,
+          "adjustedKm": 3967.9,
+          "kgCo2e": 461.1
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-siim-2025",
+      "label": "SIIM Annual Conference 2025",
+      "date": "2025-05-21",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 56"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 871.0,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "PDX",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 3735.5,
+          "adjustedKm": 4034.4,
+          "kgCo2e": 435.5
+        },
+        {
+          "origin": "PDX",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 3735.5,
+          "adjustedKm": 4034.4,
+          "kgCo2e": 435.5
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-scct-2025",
+      "label": "SCCT Annual Scientific Meeting 2025",
+      "date": "2025-07-18",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "International 10"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 197.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "YUL",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 786.4,
+          "adjustedKm": 849.4,
+          "kgCo2e": 98.7
+        },
+        {
+          "origin": "YUL",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 786.4,
+          "adjustedKm": 849.4,
+          "kgCo2e": 98.7
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-msu-2025",
+      "label": "Michigan State University visiting professor lectures",
+      "date": "2025-08-19",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 59",
+        "National 60"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 154.6,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "DTW",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 616.0,
+          "adjustedKm": 665.3,
+          "kgCo2e": 77.3
+        },
+        {
+          "origin": "DTW",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 616.0,
+          "adjustedKm": 665.3,
+          "kgCo2e": 77.3
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Detroit is used as an airport proxy for East Lansing; ground transfer excluded. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-acr-qsi-2025",
+      "label": "ACR QSI Conference 2025",
+      "date": "2025-09-11",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 61"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 908.2,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "SAN",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3618.5,
+          "adjustedKm": 3908.0,
+          "kgCo2e": 454.1
+        },
+        {
+          "origin": "SAN",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3618.5,
+          "adjustedKm": 3908.0,
+          "kgCo2e": 454.1
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-miccai-daejeon-2025",
+      "label": "MICCAI Daejeon 2025",
+      "date": "2025-09-23",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "International 11"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 2605.2,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "ICN",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 11173.6,
+          "adjustedKm": 12067.5,
+          "kgCo2e": 1302.6
+        },
+        {
+          "origin": "ICN",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 11173.6,
+          "adjustedKm": 12067.5,
+          "kgCo2e": 1302.6
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Incheon is a gateway proxy for Daejeon; ground transfer is excluded. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-aire-sabi-2025",
+      "label": "AIRE and SABI Nashville 2025",
+      "date": "2025-10-11",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 62",
+        "National 63"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2025-10-14",
+      "kgCo2e": 218.6,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "BNA",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 871.1,
+          "adjustedKm": 940.8,
+          "kgCo2e": 109.3
+        },
+        {
+          "origin": "BNA",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 871.1,
+          "adjustedKm": 940.8,
+          "kgCo2e": 109.3
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-rsna-2025",
+      "label": "RSNA Annual Meeting 2025",
+      "date": "2025-11-30",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 64",
+        "National 65",
+        "National 66",
+        "National 67",
+        "National 68",
+        "National 69",
+        "National 70"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2025-12-04",
+      "kgCo2e": 237.2,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "ORD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 945.0,
+          "adjustedKm": 1020.6,
+          "kgCo2e": 118.6
+        },
+        {
+          "origin": "ORD",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 945.0,
+          "adjustedKm": 1020.6,
+          "kgCo2e": 118.6
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-cerraf-2026",
+      "label": "AAR CERRAF Winter Retreat 2026",
+      "date": "2026-02-02",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 71"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2026-02-03",
+      "kgCo2e": 908.2,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "SAN",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3618.5,
+          "adjustedKm": 3908.0,
+          "kgCo2e": 454.1
+        },
+        {
+          "origin": "SAN",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 3618.5,
+          "adjustedKm": 3908.0,
+          "kgCo2e": 454.1
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-columbia-2026-feb",
+      "label": "Columbia University appearances - February 2026",
+      "date": "2026-02-06",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 72",
+        "National 73"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2026-02-09",
+      "kgCo2e": 92.0,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "LGA",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 366.9,
+          "adjustedKm": 396.2,
+          "kgCo2e": 46.0
+        },
+        {
+          "origin": "LGA",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 366.9,
+          "adjustedKm": 396.2,
+          "kgCo2e": 46.0
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Two Columbia appearances four days apart share one estimated New York trip; rail is a possible alternative mode and is not confirmed. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-ecr-2026",
+      "label": "European Congress of Radiology 2026",
+      "date": "2026-03-05",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "International 13",
+        "International 14"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2026-03-07",
+      "kgCo2e": 1670.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "VIE",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 7164.7,
+          "adjustedKm": 7737.9,
+          "kgCo2e": 835.2
+        },
+        {
+          "origin": "VIE",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 7164.7,
+          "adjustedKm": 7737.9,
+          "kgCo2e": 835.2
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-aar-2026",
+      "label": "AAR Annual Meeting 2026",
+      "date": "2026-03-18",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 76",
+        "National 77",
+        "National 78"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "endDate": "2026-03-19",
+      "kgCo2e": 73.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "PIT",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 292.6,
+          "adjustedKm": 316.0,
+          "kgCo2e": 36.7
+        },
+        {
+          "origin": "PIT",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 292.6,
+          "adjustedKm": 316.0,
+          "kgCo2e": 36.7
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-arrs-2026",
+      "label": "ARRS Categorical Course 2026",
+      "date": "2026-04-13",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 79"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 73.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "PIT",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 292.6,
+          "adjustedKm": 316.0,
+          "kgCo2e": 36.7
+        },
+        {
+          "origin": "PIT",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 292.6,
+          "adjustedKm": 316.0,
+          "kgCo2e": 36.7
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-uab-2026",
+      "label": "UAB Grand Rounds 2026",
+      "date": "2026-06-01",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 84"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 257.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "BHM",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 1025.8,
+          "adjustedKm": 1107.9,
+          "kgCo2e": 128.7
+        },
+        {
+          "origin": "BHM",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 1025.8,
+          "adjustedKm": 1107.9,
+          "kgCo2e": 128.7
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "cv-chase-2026",
+      "label": "IEEE/ACM CHASE 2026",
+      "date": "2026-08-04",
+      "status": "past",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 85"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 73.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "PIT",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 292.6,
+          "adjustedKm": 316.0,
+          "kgCo2e": 36.7
+        },
+        {
+          "origin": "PIT",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "short",
+          "greatCircleKm": 292.6,
+          "adjustedKm": 316.0,
+          "kgCo2e": 36.7
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "stanford-2027",
+      "label": "Stanford University invited radiology lecture",
+      "date": "2027-01-13",
+      "status": "upcoming",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "National 93"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 905.4,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "SFO",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 3883.4,
+          "adjustedKm": 4194.1,
+          "kgCo2e": 452.7
+        },
+        {
+          "origin": "SFO",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 3883.4,
+          "adjustedKm": 4194.1,
+          "kgCo2e": 452.7
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. Estimated home airport from user-supplied career period: IAD."
+    },
+    {
+      "id": "ht-medica-2027-madrid",
+      "label": "HT Medica Advanced Abdominal Imaging Course - Madrid",
+      "date": "2027-01-29",
+      "status": "upcoming",
+      "included": true,
+      "mode": "flight",
+      "cvReferences": [
+        "International 21",
+        "International 22"
+      ],
+      "evidenceStatus": "estimated-itinerary",
+      "kgCo2e": 1428.0,
+      "segments": [
+        {
+          "origin": "IAD",
+          "destination": "MAD",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 6125.0,
+          "adjustedKm": 6615.0,
+          "kgCo2e": 714.0
+        },
+        {
+          "origin": "MAD",
+          "destination": "IAD",
+          "cabin": "ECONOMY",
+          "haul": "long",
+          "greatCircleKm": 6125.0,
+          "adjustedKm": 6615.0,
+          "kgCo2e": 714.0
+        }
+      ],
+      "assumption": "Estimated separate round-trip economy travel from the date-based home airport; CV appearance is documented, but actual flight, connections, and travel mode are not confirmed. Airport is a destination-city proxy; ground transfers are not included. CV specifies Spain; Madrid was confirmed in the earlier website discussion. Estimated home airport from user-supplied career period: IAD."
     }
   ],
-  "coverageNote": "Documented talk-related trips only. Earlier aggregate talk-location counts are not converted into trips until itinerary-level travel is backfilled.",
+  "coverageNote": "Estimated flight footprint for mapped CV speaking appearances from July 2022 onward, plus existing documented website trips. Multiple sessions at one meeting share one estimated trip. Virtual/local appearances and unresolved entries are excluded, not assigned zero emissions. See data/cv-travel-audit.json; this is not a complete career travel inventory.",
   "methodology": {
     "flightFactors": "UK Government greenhouse gas conversion factors for company reporting: 2026 methodology",
     "flightFactorsUrl": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
